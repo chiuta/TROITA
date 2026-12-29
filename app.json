@@ -1,0 +1,345 @@
+{
+  "id": "troita",
+  "name": "TROIȚA",
+  "tagline": "troițe și lăcașuri vechi sau de lemn",
+  "singular": "Loc de închinare",
+  "icon": "✝️",
+  "color": "#4e342e",
+  "data": "https://chiuta.ro/vatra-date/troita/",
+  "tag": "vatra-troita",
+  "version": "0.6.0",
+  "fields": {
+    "historic": "Tip istoric",
+    "building:material": "Material",
+    "material": "Material",
+    "denomination": "Confesiune",
+    "start_date": "Datare",
+    "ref:RO:lmi": "Cod LMI",
+    "opening_hours": "Program"
+  },
+  "values": {
+    "wayside_cross": "troiță / cruce de drum",
+    "wayside_shrine": "icoană / altar de drum",
+    "church": "biserică",
+    "monastery": "mănăstire",
+    "wood": "lemn",
+    "stone": "piatră",
+    "metal": "metal",
+    "romanian_orthodox": "ortodoxă română",
+    "greek_catholic": "greco-catolică",
+    "roman_catholic": "romano-catolică",
+    "reformed": "reformată",
+    "yes": "da"
+  },
+  "reports": {
+    "ok": "✅ Îngrijită",
+    "damaged": "🛠️ Are nevoie de reparații",
+    "missing": "❓ Nu mai există"
+  },
+  "bad": [
+    "damaged",
+    "missing"
+  ],
+  "filters": [
+    {
+      "id": "cross",
+      "tag": "historic",
+      "value": "wayside_cross",
+      "label": "✝️ Troițe și cruci"
+    },
+    {
+      "id": "wood",
+      "tag": "building:material",
+      "value": "wood",
+      "label": "🪵 De lemn"
+    },
+    {
+      "id": "lmi",
+      "tag": "ref:RO:lmi",
+      "has": true,
+      "label": "🏷️ Cu cod LMI"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "wayside crosses and old or wooden churches",
+      "singular": "Sacred place",
+      "fields": {
+        "historic": "Historic type",
+        "building:material": "Material",
+        "material": "Material",
+        "denomination": "Denomination",
+        "start_date": "Dates from",
+        "ref:RO:lmi": "LMI heritage code",
+        "opening_hours": "Hours"
+      },
+      "values": {
+        "wayside_cross": "wayside cross",
+        "wayside_shrine": "wayside shrine",
+        "church": "church",
+        "monastery": "monastery",
+        "wood": "wood",
+        "stone": "stone",
+        "metal": "metal",
+        "romanian_orthodox": "Romanian Orthodox",
+        "greek_catholic": "Greek Catholic",
+        "roman_catholic": "Roman Catholic",
+        "reformed": "Reformed",
+        "yes": "yes"
+      },
+      "reports": {
+        "ok": "✅ Looked after",
+        "damaged": "🛠️ Needs repair",
+        "missing": "❓ No longer there"
+      },
+      "filters": {
+        "cross": "✝️ Wayside crosses",
+        "wood": "🪵 Wooden",
+        "lmi": "🏷️ With LMI code"
+      }
+    },
+    "hu": {
+      "tagline": "útszéli keresztek, régi és fatemplomok",
+      "singular": "Szent hely",
+      "fields": {
+        "historic": "Történeti típus",
+        "building:material": "Anyag",
+        "material": "Anyag",
+        "denomination": "Felekezet",
+        "start_date": "Keletkezés",
+        "ref:RO:lmi": "LMI műemlékkód",
+        "opening_hours": "Nyitvatartás"
+      },
+      "values": {
+        "wayside_cross": "útszéli kereszt",
+        "wayside_shrine": "útszéli képoszlop",
+        "church": "templom",
+        "monastery": "kolostor",
+        "wood": "fa",
+        "stone": "kő",
+        "metal": "fém",
+        "romanian_orthodox": "román ortodox",
+        "greek_catholic": "görögkatolikus",
+        "roman_catholic": "római katolikus",
+        "reformed": "református",
+        "yes": "igen"
+      },
+      "reports": {
+        "ok": "✅ Gondozott",
+        "damaged": "🛠️ Javításra szorul",
+        "missing": "❓ Már nincs meg"
+      },
+      "filters": {
+        "cross": "✝️ Útszéli keresztek",
+        "wood": "🪵 Fából",
+        "lmi": "🏷️ LMI-kóddal"
+      }
+    },
+    "de": {
+      "tagline": "Wegkreuze und alte oder hölzerne Kirchen",
+      "singular": "Sakraler Ort",
+      "fields": {
+        "historic": "Historischer Typ",
+        "building:material": "Material",
+        "material": "Material",
+        "denomination": "Konfession",
+        "start_date": "Entstanden",
+        "ref:RO:lmi": "LMI-Denkmalcode",
+        "opening_hours": "Öffnungszeiten"
+      },
+      "values": {
+        "wayside_cross": "Wegkreuz",
+        "wayside_shrine": "Bildstock",
+        "church": "Kirche",
+        "monastery": "Kloster",
+        "wood": "Holz",
+        "stone": "Stein",
+        "metal": "Metall",
+        "romanian_orthodox": "rumänisch-orthodox",
+        "greek_catholic": "griechisch-katholisch",
+        "roman_catholic": "römisch-katholisch",
+        "reformed": "reformiert",
+        "yes": "ja"
+      },
+      "reports": {
+        "ok": "✅ Gepflegt",
+        "damaged": "🛠️ Reparaturbedürftig",
+        "missing": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "cross": "✝️ Wegkreuze",
+        "wood": "🪵 Aus Holz",
+        "lmi": "🏷️ Mit LMI-Code"
+      }
+    },
+    "fr": {
+      "tagline": "croix de chemin et églises anciennes ou en bois",
+      "singular": "Lieu sacré",
+      "fields": {
+        "historic": "Type historique",
+        "building:material": "Matériau",
+        "material": "Matériau",
+        "denomination": "Confession",
+        "start_date": "Date",
+        "ref:RO:lmi": "Code LMI",
+        "opening_hours": "Horaires"
+      },
+      "values": {
+        "wayside_cross": "croix de chemin",
+        "wayside_shrine": "oratoire",
+        "church": "église",
+        "monastery": "monastère",
+        "wood": "bois",
+        "stone": "pierre",
+        "metal": "métal",
+        "romanian_orthodox": "orthodoxe roumaine",
+        "greek_catholic": "grecque-catholique",
+        "roman_catholic": "catholique romaine",
+        "reformed": "réformée",
+        "yes": "oui"
+      },
+      "reports": {
+        "ok": "✅ Entretenu",
+        "damaged": "🛠️ À réparer",
+        "missing": "❓ N’existe plus"
+      },
+      "filters": {
+        "cross": "✝️ Croix de chemin",
+        "wood": "🪵 En bois",
+        "lmi": "🏷️ Avec code LMI"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Troițe și biserici vechi",
+      "lead": "Troițe, cruci de drum și lăcașuri de lemn, istorice sau de patrimoniu din România, din OpenStreetMap. Nu sunt toate bisericile.",
+      "cards": [
+        [
+          "🪵",
+          "Lemnul vechi",
+          "Un filtru separat pentru lăcașurile marcate ca fiind din lemn."
+        ],
+        [
+          "🛠️",
+          "Grijă",
+          "Poți nota că o troiță are nevoie de reparații sau nu mai există."
+        ]
+      ],
+      "faq": [
+        [
+          "De ce lipsește o troiță din satul meu?",
+          "Probabil nu e încă pe OpenStreetMap. O poți adăuga din aplicație."
+        ],
+        [
+          "Sunt deschise?",
+          "Aplicația arată programul doar dacă e trecut în hartă. Întreabă la parohie."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Wayside crosses and old churches",
+      "lead": "Wayside crosses and wooden, historic or heritage places of worship in Romania, from OpenStreetMap. Not every church.",
+      "cards": [
+        [
+          "🪵",
+          "Old timber",
+          "A separate filter for places mapped as wooden."
+        ],
+        [
+          "🛠️",
+          "Care",
+          "Note that a cross needs repair or is gone."
+        ]
+      ],
+      "faq": [
+        [
+          "Why is a cross in my village missing?",
+          "It is probably not on OpenStreetMap yet. You can add it in the app."
+        ],
+        [
+          "Are they open?",
+          "Hours appear only if mapped. Ask at the parish."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Útszéli keresztek és régi templomok",
+      "lead": "Romániai útszéli keresztek, valamint fa-, történelmi vagy műemlék templomok az OpenStreetMapből. Nem minden templom.",
+      "cards": [
+        [
+          "🪵",
+          "Régi fatemplomok",
+          "Külön szűrő a fából épültként jelölt helyekre."
+        ],
+        [
+          "🛠️",
+          "Gondoskodás",
+          "Jelezheted, ha javításra szorul vagy eltűnt."
+        ]
+      ],
+      "faq": [
+        [
+          "Miért hiányzik egy kereszt a falumból?",
+          "Valószínűleg még nincs az OpenStreetMapen. Az alkalmazásban hozzáadhatod."
+        ],
+        [
+          "Nyitva vannak?",
+          "Nyitvatartás csak akkor látszik, ha a térképen szerepel. Érdeklődj a parókián."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wegkreuze und alte Kirchen",
+      "lead": "Wegkreuze sowie hölzerne, historische oder denkmalgeschützte Gotteshäuser in Rumänien aus OpenStreetMap. Nicht alle Kirchen.",
+      "cards": [
+        [
+          "🪵",
+          "Altes Holz",
+          "Eigener Filter für als Holzbau erfasste Orte."
+        ],
+        [
+          "🛠️",
+          "Pflege",
+          "Melde Reparaturbedarf oder Verlust."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum fehlt ein Kreuz aus meinem Dorf?",
+          "Vermutlich fehlt es noch in OpenStreetMap. Du kannst es in der App hinzufügen."
+        ],
+        [
+          "Sind sie geöffnet?",
+          "Zeiten erscheinen nur, wenn erfasst. Frag in der Pfarrei."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Croix de chemin et vieilles églises",
+      "lead": "Croix de chemin et lieux de culte en bois, historiques ou protégés en Roumanie, d’après OpenStreetMap. Pas toutes les églises.",
+      "cards": [
+        [
+          "🪵",
+          "Le bois ancien",
+          "Un filtre pour les édifices notés en bois."
+        ],
+        [
+          "🛠️",
+          "Entretien",
+          "Signalez une réparation nécessaire ou une disparition."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi une croix de mon village manque-t-elle ?",
+          "Elle n’est sans doute pas encore dans OpenStreetMap. Ajoutez-la dans l’application."
+        ],
+        [
+          "Sont-elles ouvertes ?",
+          "Les horaires n’apparaissent que s’ils sont saisis. Renseignez-vous à la paroisse."
+        ]
+      ]
+    }
+  }
+}
