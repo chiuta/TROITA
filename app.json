@@ -7,7 +7,7 @@
   "color": "#4e342e",
   "data": "https://chiuta.ro/vatra-date/troita/",
   "tag": "vatra-troita",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "fields": {
     "historic": "Tip istoric",
     "building:material": "Material",
