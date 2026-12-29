@@ -1,0 +1,63 @@
+{
+ "tagline": "boží muka a staré či dřevěné kostely",
+ "singular": "Posvátné místo",
+ "fields": {
+  "historic": "Historický typ",
+  "building:material": "Materiál",
+  "material": "Materiál",
+  "denomination": "Vyznání",
+  "start_date": "Pochází z",
+  "ref:RO:lmi": "Památkový kód LMI",
+  "opening_hours": "Otevírací doba"
+ },
+ "reports": {
+  "ok": "✅ Udržované",
+  "damaged": "🛠️ Potřebuje opravu",
+  "missing": "❓ Už tu není"
+ },
+ "landing": {
+  "headline": "Boží muka a staré kostely",
+  "lead": "Kříže u cest a dřevěné, historické či památkově chráněné svatostánky v Rumunsku z OpenStreetMap. Ne všechny kostely.",
+  "cards": [
+   [
+    "🪵",
+    "Staré dřevo",
+    "Samostatný filtr pro místa zmapovaná jako dřevěná."
+   ],
+   [
+    "🛠️",
+    "Péče",
+    "Dejte vědět, že kříž potřebuje opravu nebo zmizel."
+   ]
+  ],
+  "faq": [
+   [
+    "Proč chybí kříž z naší vesnice?",
+    "Nejspíš ještě není v OpenStreetMap. Můžete ho přidat v aplikaci."
+   ],
+   [
+    "Je tam otevřeno?",
+    "Otevírací doba se zobrazí, jen pokud je zmapovaná. Zeptejte se na farnosti."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "kříž u cesty",
+  "wayside_shrine": "boží muka",
+  "church": "kostel",
+  "monastery": "klášter",
+  "wood": "dřevo",
+  "stone": "kámen",
+  "metal": "kov",
+  "romanian_orthodox": "rumunské pravoslavné",
+  "greek_catholic": "řeckokatolické",
+  "roman_catholic": "římskokatolické",
+  "reformed": "reformované",
+  "yes": "ano"
+ },
+ "filters": {
+  "cross": "✝️ Kříže u cest",
+  "wood": "🪵 Dřevěné",
+  "lmi": "🏷️ S kódem LMI"
+ }
+}

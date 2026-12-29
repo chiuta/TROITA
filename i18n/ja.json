@@ -1,0 +1,63 @@
+{
+ "tagline": "路傍の十字架と古い教会・木造教会",
+ "singular": "祈りの場",
+ "fields": {
+  "historic": "史跡の種類",
+  "building:material": "素材",
+  "material": "素材",
+  "denomination": "教派",
+  "start_date": "年代",
+  "ref:RO:lmi": "LMI文化財コード",
+  "opening_hours": "公開時間"
+ },
+ "reports": {
+  "ok": "✅ 手入れされている",
+  "damaged": "🛠️ 修理が必要",
+  "missing": "❓ もうない"
+ },
+ "landing": {
+  "headline": "路傍の十字架と古い教会",
+  "lead": "OpenStreetMapに登録されたルーマニアの路傍の十字架と、木造・歴史的・文化財の祈りの場。すべての教会ではありません。",
+  "cards": [
+   [
+    "🪵",
+    "古い木造",
+    "木造と登録された場所だけを絞り込めます。"
+   ],
+   [
+    "🛠️",
+    "見守り",
+    "十字架の修理の必要や消失を記録できます。"
+   ]
+  ],
+  "faq": [
+   [
+    "うちの村の十字架が載っていないのはなぜ？",
+    "おそらくOpenStreetMapにまだ登録されていません。アプリから追加できます。"
+   ],
+   [
+    "中に入れますか？",
+    "時間は地図に登録がある場合のみ表示されます。教区にお尋ねください。"
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "路傍の十字架",
+  "wayside_shrine": "路傍の祠",
+  "church": "教会",
+  "monastery": "修道院",
+  "wood": "木",
+  "stone": "石",
+  "metal": "金属",
+  "romanian_orthodox": "ルーマニア正教会",
+  "greek_catholic": "ギリシャ・カトリック",
+  "roman_catholic": "ローマ・カトリック",
+  "reformed": "改革派",
+  "yes": "はい"
+ },
+ "filters": {
+  "cross": "✝️ 路傍の十字架",
+  "wood": "🪵 木造",
+  "lmi": "🏷️ LMIコード付き"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "tagline": "길가 십자가와 오래된 교회·목조 교회",
+ "singular": "예배 장소",
+ "fields": {
+  "historic": "역사 유형",
+  "building:material": "재질",
+  "material": "재질",
+  "denomination": "교파",
+  "start_date": "조성 시기",
+  "ref:RO:lmi": "LMI 문화재 코드",
+  "opening_hours": "개방 시간"
+ },
+ "reports": {
+  "ok": "✅ 관리 잘 됨",
+  "damaged": "🛠️ 수리 필요",
+  "missing": "❓ 이제 없음"
+ },
+ "landing": {
+  "headline": "길가 십자가와 옛 교회",
+  "lead": "OpenStreetMap에 있는 루마니아의 길가 십자가와 목조·역사·문화유산 예배 장소예요. 모든 교회가 있는 것은 아니에요.",
+  "cards": [
+   [
+    "🪵",
+    "오래된 목재",
+    "목조로 등록된 곳만 보는 필터가 따로 있어요."
+   ],
+   [
+    "🛠️",
+    "돌봄",
+    "십자가에 수리가 필요하거나 없어졌다고 알려 주세요."
+   ]
+  ],
+  "faq": [
+   [
+    "왜 우리 마을의 십자가는 없나요?",
+    "아마 아직 OpenStreetMap에 없을 거예요. 앱에서 추가할 수 있어요."
+   ],
+   [
+    "개방되어 있나요?",
+    "개방 시간은 지도에 등록된 경우에만 보여요. 본당에 문의하세요."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "길가 십자가",
+  "wayside_shrine": "길가 성소",
+  "church": "교회",
+  "monastery": "수도원",
+  "wood": "나무",
+  "stone": "돌",
+  "metal": "금속",
+  "romanian_orthodox": "루마니아 정교회",
+  "greek_catholic": "그리스 가톨릭",
+  "roman_catholic": "로마 가톨릭",
+  "reformed": "개혁교회",
+  "yes": "예"
+ },
+ "filters": {
+  "cross": "✝️ 길가 십자가",
+  "wood": "🪵 목조",
+  "lmi": "🏷️ LMI 코드 있음"
+ }
+}

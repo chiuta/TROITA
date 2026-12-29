@@ -1,0 +1,63 @@
+{
+ "tagline": "dromesqe truśula thaj purane vaj kaśtune khangeră",
+ "singular": "Sfinto than",
+ "fields": {
+  "historic": "Historiko tipo",
+  "building:material": "Materiàlo",
+  "material": "Materiàlo",
+  "denomination": "Konfesia",
+  "start_date": "Andar",
+  "ref:RO:lmi": "LMI patrimoniesqo kodo",
+  "opening_hours": "Programo"
+ },
+ "reports": {
+  "ok": "✅ Laććhe arakhlo",
+  "damaged": "🛠️ Trubul laććharipen",
+  "missing": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Dromesqe truśula thaj purane khangeră",
+  "lead": "Dromesqe truśula thaj kaśtune, historikane vaj patrimoniesqe rugimasqe thana ande Rumùnia, andar OpenStreetMap. Naj sa e khangeră.",
+  "cards": [
+   [
+    "🪵",
+    "Purano kaśt",
+    "Ulavdo filtro vaś e thana markome sar kaśtune."
+   ],
+   [
+    "🛠️",
+    "Sama",
+    "Śaj ramos kaj jekh truśul trubul laććharipen vaj maj naj."
+   ]
+  ],
+  "faq": [
+   [
+    "Soske falil jekh truśul andar muro gav?",
+    "Śaj inke naj pe OpenStreetMap. Śaj thos les ande aplikàcia."
+   ],
+   [
+    "Si phuterde?",
+    "O programo dićhol numa te si pe harta. Puć ande paròhia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "dromesqo truśul",
+  "wayside_shrine": "dromesqo altàri",
+  "church": "khangeri",
+  "monastery": "manastìra",
+  "wood": "kaśt",
+  "stone": "barr",
+  "metal": "metàlo",
+  "romanian_orthodox": "rumunikani ortodoksikani",
+  "greek_catholic": "greko-katolikani",
+  "roman_catholic": "romano-katolikani",
+  "reformed": "reformàto",
+  "yes": "va"
+ },
+ "filters": {
+  "cross": "✝️ Truśula",
+  "wood": "🪵 Kaśtune",
+  "lmi": "🏷️ LMI kodosa"
+ }
+}

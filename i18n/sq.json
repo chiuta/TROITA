@@ -1,0 +1,63 @@
+{
+ "tagline": "kryqe udhësh dhe kisha të vjetra ose prej druri",
+ "singular": "Vend i shenjtë",
+ "fields": {
+  "historic": "Lloji historik",
+  "building:material": "Materiali",
+  "material": "Materiali",
+  "denomination": "Besimi",
+  "start_date": "Datohet",
+  "ref:RO:lmi": "Kodi i trashëgimisë LMI",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ I mirëmbajtur",
+  "damaged": "🛠️ Duhet riparuar",
+  "missing": "❓ S'është më aty"
+ },
+ "landing": {
+  "headline": "Kryqe udhësh dhe kisha të vjetra",
+  "lead": "Kryqe udhësh dhe faltore prej druri, historike ose të trashëgimisë në Rumani, nga OpenStreetMap. Jo çdo kishë.",
+  "cards": [
+   [
+    "🪵",
+    "Druri i vjetër",
+    "Filtër më vete për vendet e hartuara si prej druri."
+   ],
+   [
+    "🛠️",
+    "Kujdesi",
+    "Shëno që një kryq duhet riparuar ose nuk është më."
+   ]
+  ],
+  "faq": [
+   [
+    "Pse mungon një kryq në fshatin tim?",
+    "Ndoshta nuk është ende në OpenStreetMap. Mund ta shtosh në aplikacion."
+   ],
+   [
+    "A janë të hapura?",
+    "Orari shfaqet vetëm nëse është hartuar. Pyet në famulli."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "kryq udhe",
+  "wayside_shrine": "faltore udhe",
+  "church": "kishë",
+  "monastery": "manastir",
+  "wood": "dru",
+  "stone": "gur",
+  "metal": "metal",
+  "romanian_orthodox": "ortodokse rumune",
+  "greek_catholic": "greko-katolike",
+  "roman_catholic": "romano-katolike",
+  "reformed": "reformate",
+  "yes": "po"
+ },
+ "filters": {
+  "cross": "✝️ Kryqe udhësh",
+  "wood": "🪵 Prej druri",
+  "lmi": "🏷️ Me kod LMI"
+ }
+}

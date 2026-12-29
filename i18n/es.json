@@ -1,0 +1,63 @@
+{
+ "tagline": "cruces de camino e iglesias antiguas o de madera",
+ "singular": "Lugar sagrado",
+ "fields": {
+  "historic": "Tipo histórico",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Confesión",
+  "start_date": "Data de",
+  "ref:RO:lmi": "Código de patrimonio LMI",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Bien cuidado",
+  "damaged": "🛠️ Necesita reparación",
+  "missing": "❓ Ya no existe"
+ },
+ "landing": {
+  "headline": "Cruces de camino e iglesias antiguas",
+  "lead": "Cruces de camino y lugares de culto de madera, históricos o patrimoniales de Rumanía, según OpenStreetMap. No están todas las iglesias.",
+  "cards": [
+   [
+    "🪵",
+    "Madera antigua",
+    "Un filtro aparte para los lugares cartografiados como de madera."
+   ],
+   [
+    "🛠️",
+    "Cuidado",
+    "Indica que una cruz necesita reparación o ha desaparecido."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Por qué falta una cruz de mi pueblo?",
+    "Probablemente aún no está en OpenStreetMap. Puedes añadirla en la app."
+   ],
+   [
+    "¿Están abiertos?",
+    "El horario solo aparece si está cartografiado. Pregunta en la parroquia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "cruz de camino",
+  "wayside_shrine": "capillita de camino",
+  "church": "iglesia",
+  "monastery": "monasterio",
+  "wood": "madera",
+  "stone": "piedra",
+  "metal": "metal",
+  "romanian_orthodox": "ortodoxa rumana",
+  "greek_catholic": "greco-católica",
+  "roman_catholic": "católica romana",
+  "reformed": "reformada",
+  "yes": "sí"
+ },
+ "filters": {
+  "cross": "✝️ Cruces de camino",
+  "wood": "🪵 De madera",
+  "lmi": "🏷️ Con código LMI"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "tagline": "prícestné kríže a staré či drevené kostoly",
+ "singular": "Posvätné miesto",
+ "fields": {
+  "historic": "Historický typ",
+  "building:material": "Materiál",
+  "material": "Materiál",
+  "denomination": "Vierovyznanie",
+  "start_date": "Datovanie",
+  "ref:RO:lmi": "Kód pamiatky LMI",
+  "opening_hours": "Otváracie hodiny"
+ },
+ "reports": {
+  "ok": "✅ Udržiavané",
+  "damaged": "🛠️ Treba opraviť",
+  "missing": "❓ Už tam nie je"
+ },
+ "landing": {
+  "headline": "Prícestné kríže a staré kostoly",
+  "lead": "Prícestné kríže a drevené, historické či pamiatkovo chránené bohoslužobné miesta v Rumunsku z OpenStreetMap. Nie sú to všetky kostoly.",
+  "cards": [
+   [
+    "🪵",
+    "Staré drevo",
+    "Samostatný filter pre miesta zmapované ako drevené."
+   ],
+   [
+    "🛠️",
+    "Starostlivosť",
+    "Zaznač, že kríž treba opraviť alebo že zmizol."
+   ]
+  ],
+  "faq": [
+   [
+    "Prečo chýba kríž v mojej dedine?",
+    "Pravdepodobne ešte nie je v OpenStreetMap. Môžeš ho pridať v aplikácii."
+   ],
+   [
+    "Sú otvorené?",
+    "Hodiny sa zobrazia, len ak sú v mape. Opýtaj sa na farskom úrade."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "prícestný kríž",
+  "wayside_shrine": "božia muka",
+  "church": "kostol",
+  "monastery": "kláštor",
+  "wood": "drevo",
+  "stone": "kameň",
+  "metal": "kov",
+  "romanian_orthodox": "rumunské pravoslávne",
+  "greek_catholic": "gréckokatolícke",
+  "roman_catholic": "rímskokatolícke",
+  "reformed": "reformované",
+  "yes": "áno"
+ },
+ "filters": {
+  "cross": "✝️ Prícestné kríže",
+  "wood": "🪵 Drevené",
+  "lmi": "🏷️ S kódom LMI"
+ }
+}

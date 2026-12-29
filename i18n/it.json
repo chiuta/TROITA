@@ -1,0 +1,63 @@
+{
+ "tagline": "croci votive e chiese antiche o di legno",
+ "singular": "Luogo sacro",
+ "fields": {
+  "historic": "Tipo storico",
+  "building:material": "Materiale",
+  "material": "Materiale",
+  "denomination": "Confessione",
+  "start_date": "Risale a",
+  "ref:RO:lmi": "Codice LMI (beni culturali)",
+  "opening_hours": "Orari"
+ },
+ "reports": {
+  "ok": "✅ Ben curato",
+  "damaged": "🛠️ Da riparare",
+  "missing": "❓ Non c’è più"
+ },
+ "landing": {
+  "headline": "Croci votive e chiese antiche",
+  "lead": "Croci votive e luoghi di culto in legno, storici o tutelati in Romania, da OpenStreetMap. Non tutte le chiese.",
+  "cards": [
+   [
+    "🪵",
+    "Legno antico",
+    "Un filtro a parte per i luoghi mappati come in legno."
+   ],
+   [
+    "🛠️",
+    "Cura",
+    "Annota che una croce va riparata o non c’è più."
+   ]
+  ],
+  "faq": [
+   [
+    "Perché manca una croce del mio paese?",
+    "Probabilmente non è ancora su OpenStreetMap. Puoi aggiungerla nell’app."
+   ],
+   [
+    "Sono aperti?",
+    "Gli orari compaiono solo se mappati. Chiedi in parrocchia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "croce votiva",
+  "wayside_shrine": "edicola votiva",
+  "church": "chiesa",
+  "monastery": "monastero",
+  "wood": "legno",
+  "stone": "pietra",
+  "metal": "metallo",
+  "romanian_orthodox": "ortodossa romena",
+  "greek_catholic": "greco-cattolica",
+  "roman_catholic": "cattolica romana",
+  "reformed": "riformata",
+  "yes": "sì"
+ },
+ "filters": {
+  "cross": "✝️ Croci votive",
+  "wood": "🪵 In legno",
+  "lmi": "🏷️ Con codice LMI"
+ }
+}

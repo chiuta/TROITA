@@ -1,0 +1,63 @@
+{
+ "tagline": "cruces viales et ecclesiae veteres aut ligneae",
+ "singular": "Locus sacer",
+ "fields": {
+  "historic": "Genus historicum",
+  "building:material": "Materia",
+  "material": "Materia",
+  "denomination": "Confessio",
+  "start_date": "Aetas",
+  "ref:RO:lmi": "Codex patrimonii LMI",
+  "opening_hours": "Horae"
+ },
+ "reports": {
+  "ok": "✅ Bene curatus",
+  "damaged": "🛠️ Refectione eget",
+  "missing": "❓ Non iam exstat"
+ },
+ "landing": {
+  "headline": "Cruces viales et ecclesiae veteres",
+  "lead": "Cruces viales et aedes sacrae ligneae, historicae aut patrimonii in Romania, ex OpenStreetMap. Non omnes ecclesiae.",
+  "cards": [
+   [
+    "🪵",
+    "Lignum vetus",
+    "Cribrum proprium locis ut ligneis notatis."
+   ],
+   [
+    "🛠️",
+    "Cura",
+    "Nota crucem refectione egere aut evanuisse."
+   ]
+  ],
+  "faq": [
+   [
+    "Cur crux in vico meo deest?",
+    "Probabiliter nondum in OpenStreetMap est. In applicatione eam addere potes."
+   ],
+   [
+    "Suntne apertae?",
+    "Horae tantum apparent si in tabula sunt. Apud paroeciam interroga."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "crux vialis",
+  "wayside_shrine": "aedicula vialis",
+  "church": "ecclesia",
+  "monastery": "monasterium",
+  "wood": "lignum",
+  "stone": "lapis",
+  "metal": "metallum",
+  "romanian_orthodox": "orthodoxa Romanica",
+  "greek_catholic": "Graeco-catholica",
+  "roman_catholic": "Romano-catholica",
+  "reformed": "reformata",
+  "yes": "ita"
+ },
+ "filters": {
+  "cross": "✝️ Cruces viales",
+  "wood": "🪵 Ligneae",
+  "lmi": "🏷️ Cum codice LMI"
+ }
+}

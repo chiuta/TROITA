@@ -1,0 +1,63 @@
+{
+ "tagline": "yol haçları ve eski yaki aqaç kilseler",
+ "singular": "Muqaddes yer",
+ "fields": {
+  "historic": "Tarihiy çeşit",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Mezhep",
+  "start_date": "Tarihı",
+  "ref:RO:lmi": "LMI miras kodu",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Baqımlı",
+  "damaged": "🛠️ Tamir kerek",
+  "missing": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Yol haçları ve eski kilseler",
+  "lead": "Romaniyada yol haçları ve aqaç, tarihiy yaki miras sayılğan ibadet yerleri, OpenStreetMap'ten. Er kilse degil.",
+  "cards": [
+   [
+    "🪵",
+    "Eski aqaç",
+    "Aqaçtan olaraq belgilengen yerler içün ayrı süzgüç."
+   ],
+   [
+    "🛠️",
+    "Qayğı",
+    "Haçqa tamir kerekligini yaki yoq olğanını qayd et."
+   ]
+  ],
+  "faq": [
+   [
+    "Niçün köyümdeki haç körünmey?",
+    "Belki o daa OpenStreetMap'te yoq. Onı programmada qoşıp olasıñ."
+   ],
+   [
+    "Olar açıqmı?",
+    "Saatlar tek haritada olsa körüne. Cemaattan sora."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "yol haçı",
+  "wayside_shrine": "yol boyu ibadet noqtası",
+  "church": "kilse",
+  "monastery": "monastır",
+  "wood": "aqaç",
+  "stone": "taş",
+  "metal": "metall",
+  "romanian_orthodox": "Rumın pravoslav",
+  "greek_catholic": "yunan-katolik",
+  "roman_catholic": "roma-katolik",
+  "reformed": "reformat",
+  "yes": "ebet"
+ },
+ "filters": {
+  "cross": "✝️ Yol haçları",
+  "wood": "🪵 Aqaç",
+  "lmi": "🏷️ LMI kodlu"
+ }
+}

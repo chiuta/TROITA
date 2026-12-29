@@ -1,0 +1,63 @@
+{
+ "tagline": "krajputaši i stare ili drvene crkve",
+ "singular": "Sveto mjesto",
+ "fields": {
+  "historic": "Povijesna vrsta",
+  "building:material": "Materijal",
+  "material": "Materijal",
+  "denomination": "Konfesija",
+  "start_date": "Datira iz",
+  "ref:RO:lmi": "LMI šifra baštine",
+  "opening_hours": "Radno vrijeme"
+ },
+ "reports": {
+  "ok": "✅ Održavano",
+  "damaged": "🛠️ Treba popravak",
+  "missing": "❓ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Krajputaši i stare crkve",
+  "lead": "Križevi krajputaši te drvene, povijesne i zaštićene bogomolje u Rumunjskoj, iz OpenStreetMap. Nisu sve crkve.",
+  "cards": [
+   [
+    "🪵",
+    "Staro drvo",
+    "Zaseban filtar za objekte ucrtane kao drvene."
+   ],
+   [
+    "🛠️",
+    "Briga",
+    "Zabilježi da križ treba popravak ili da ga nema."
+   ]
+  ],
+  "faq": [
+   [
+    "Zašto nedostaje križ u mom selu?",
+    "Vjerojatno još nije na OpenStreetMap. Možeš ga dodati u aplikaciji."
+   ],
+   [
+    "Jesu li otvorene?",
+    "Radno vrijeme prikazuje se samo ako je ucrtano. Pitaj u župi."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "krajputaš (križ)",
+  "wayside_shrine": "kapelica uz put",
+  "church": "crkva",
+  "monastery": "samostan",
+  "wood": "drvo",
+  "stone": "kamen",
+  "metal": "metal",
+  "romanian_orthodox": "rumunjska pravoslavna",
+  "greek_catholic": "grkokatolička",
+  "roman_catholic": "rimokatolička",
+  "reformed": "reformirana",
+  "yes": "da"
+ },
+ "filters": {
+  "cross": "✝️ Krajputaši",
+  "wood": "🪵 Drvene",
+  "lmi": "🏷️ S LMI šifrom"
+ }
+}

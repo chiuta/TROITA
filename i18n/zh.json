@@ -1,0 +1,63 @@
+{
+ "tagline": "路边十字架与古老或木结构教堂",
+ "singular": "礼拜场所",
+ "fields": {
+  "historic": "历史类型",
+  "building:material": "材质",
+  "material": "材质",
+  "denomination": "教派",
+  "start_date": "年代",
+  "ref:RO:lmi": "LMI 文物编号",
+  "opening_hours": "开放时间"
+ },
+ "reports": {
+  "ok": "✅ 维护良好",
+  "damaged": "🛠️ 需要修缮",
+  "missing": "❓ 已不存在"
+ },
+ "landing": {
+  "headline": "路边十字架和老教堂",
+  "lead": "来自 OpenStreetMap 的罗马尼亚路边十字架，以及木结构、历史性或文化遗产类礼拜场所。并非所有教堂。",
+  "cards": [
+   [
+    "🪵",
+    "古老木构",
+    "可单独筛选地图上标为木结构的场所。"
+   ],
+   [
+    "🛠️",
+    "爱护",
+    "记录某座十字架需要修缮或已消失。"
+   ]
+  ],
+  "faq": [
+   [
+    "为什么我村里的十字架没显示？",
+    "很可能还没收录到 OpenStreetMap。您可以在应用中添加。"
+   ],
+   [
+    "开放吗？",
+    "只有地图上有记录时才显示开放时间。请向堂区询问。"
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "路边十字架",
+  "wayside_shrine": "路边神龛",
+  "church": "教堂",
+  "monastery": "修道院",
+  "wood": "木",
+  "stone": "石",
+  "metal": "金属",
+  "romanian_orthodox": "罗马尼亚东正教",
+  "greek_catholic": "希腊礼天主教",
+  "roman_catholic": "罗马天主教",
+  "reformed": "归正宗",
+  "yes": "是"
+ },
+ "filters": {
+  "cross": "✝️ 路边十字架",
+  "wood": "🪵 木结构",
+  "lmi": "🏷️ 有 LMI 编号"
+ }
+}

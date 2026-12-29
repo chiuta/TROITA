@@ -1,0 +1,63 @@
+{
+ "tagline": "krzyże przydrożne i stare lub drewniane kościoły",
+ "singular": "Miejsce kultu",
+ "fields": {
+  "historic": "Typ historyczny",
+  "building:material": "Materiał",
+  "material": "Materiał",
+  "denomination": "Wyznanie",
+  "start_date": "Datowanie",
+  "ref:RO:lmi": "Kod zabytku LMI",
+  "opening_hours": "Godziny"
+ },
+ "reports": {
+  "ok": "✅ Zadbane",
+  "damaged": "🛠️ Wymaga naprawy",
+  "missing": "❓ Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Krzyże przydrożne i stare kościoły",
+  "lead": "Krzyże przydrożne oraz drewniane, historyczne i zabytkowe miejsca kultu w Rumunii, z OpenStreetMap. Nie wszystkie kościoły.",
+  "cards": [
+   [
+    "🪵",
+    "Stare drewno",
+    "Osobny filtr dla miejsc oznaczonych jako drewniane."
+   ],
+   [
+    "🛠️",
+    "Troska",
+    "Zaznacz, że krzyż wymaga naprawy lub już go nie ma."
+   ]
+  ],
+  "faq": [
+   [
+    "Dlaczego brakuje krzyża z mojej wsi?",
+    "Pewnie nie ma go jeszcze w OpenStreetMap. Możesz go dodać w aplikacji."
+   ],
+   [
+    "Czy są otwarte?",
+    "Godziny widać tylko, jeśli są na mapie. Zapytaj w parafii."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "krzyż przydrożny",
+  "wayside_shrine": "kapliczka przydrożna",
+  "church": "kościół / cerkiew",
+  "monastery": "klasztor",
+  "wood": "drewno",
+  "stone": "kamień",
+  "metal": "metal",
+  "romanian_orthodox": "Rumuński Kościół Prawosławny",
+  "greek_catholic": "greckokatolickie",
+  "roman_catholic": "rzymskokatolickie",
+  "reformed": "reformowane",
+  "yes": "tak"
+ },
+ "filters": {
+  "cross": "✝️ Krzyże przydrożne",
+  "wood": "🪵 Drewniane",
+  "lmi": "🏷️ Z kodem LMI"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "tagline": "cruzeiros e igrejas antigas ou de madeira",
+ "singular": "Lugar sagrado",
+ "fields": {
+  "historic": "Tipo histórico",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Confissão",
+  "start_date": "Data",
+  "ref:RO:lmi": "Código de património LMI",
+  "opening_hours": "Horário"
+ },
+ "reports": {
+  "ok": "✅ Bem cuidado",
+  "damaged": "🛠️ Precisa de reparação",
+  "missing": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Cruzeiros e igrejas antigas",
+  "lead": "Cruzeiros e locais de culto de madeira, históricos ou classificados na Roménia, do OpenStreetMap. Não são todas as igrejas.",
+  "cards": [
+   [
+    "🪵",
+    "Madeira antiga",
+    "Um filtro à parte para os locais mapeados como de madeira."
+   ],
+   [
+    "🛠️",
+    "Cuidado",
+    "Assinala que um cruzeiro precisa de reparação ou desapareceu."
+   ]
+  ],
+  "faq": [
+   [
+    "Porque falta um cruzeiro da minha aldeia?",
+    "Provavelmente ainda não está no OpenStreetMap. Podes adicioná-lo na aplicação."
+   ],
+   [
+    "Estão abertos?",
+    "O horário só aparece se estiver mapeado. Pergunta na paróquia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "cruzeiro",
+  "wayside_shrine": "alminhas",
+  "church": "igreja",
+  "monastery": "mosteiro",
+  "wood": "madeira",
+  "stone": "pedra",
+  "metal": "metal",
+  "romanian_orthodox": "ortodoxa romena",
+  "greek_catholic": "greco-católica",
+  "roman_catholic": "católica romana",
+  "reformed": "reformada",
+  "yes": "sim"
+ },
+ "filters": {
+  "cross": "✝️ Cruzeiros",
+  "wood": "🪵 De madeira",
+  "lmi": "🏷️ Com código LMI"
+ }
+}

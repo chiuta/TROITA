@@ -1,0 +1,63 @@
+{
+ "tagline": "yol haçları ve eski ya da ahşap kiliseler",
+ "singular": "Kutsal yer",
+ "fields": {
+  "historic": "Tarihî tür",
+  "building:material": "Malzeme",
+  "material": "Malzeme",
+  "denomination": "Mezhep",
+  "start_date": "Tarihi",
+  "ref:RO:lmi": "LMI miras kodu",
+  "opening_hours": "Saatler"
+ },
+ "reports": {
+  "ok": "✅ Bakımlı",
+  "damaged": "🛠️ Onarım gerekiyor",
+  "missing": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Yol haçları ve eski kiliseler",
+  "lead": "OpenStreetMap'ten Romanya'daki yol haçları ve ahşap, tarihî ya da miras niteliğindeki ibadet yerleri. Tüm kiliseler değil.",
+  "cards": [
+   [
+    "🪵",
+    "Eski ahşap",
+    "Haritada ahşap olarak işlenen yerler için ayrı bir filtre."
+   ],
+   [
+    "🛠️",
+    "Bakım",
+    "Bir haçın onarım gerektirdiğini ya da kaybolduğunu not et."
+   ]
+  ],
+  "faq": [
+   [
+    "Köyümdeki bir haç neden yok?",
+    "Büyük olasılıkla henüz OpenStreetMap'te değil. Uygulamadan ekleyebilirsin."
+   ],
+   [
+    "Açıklar mı?",
+    "Saatler yalnızca haritaya işlenmişse görünür. Cemaat kilisesine sor."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "yol haçı",
+  "wayside_shrine": "yol kenarı mabedi",
+  "church": "kilise",
+  "monastery": "manastır",
+  "wood": "ahşap",
+  "stone": "taş",
+  "metal": "metal",
+  "romanian_orthodox": "Rumen Ortodoks",
+  "greek_catholic": "Rum Katolik",
+  "roman_catholic": "Roma Katolik",
+  "reformed": "Reforme",
+  "yes": "evet"
+ },
+ "filters": {
+  "cross": "✝️ Yol haçları",
+  "wood": "🪵 Ahşap",
+  "lmi": "🏷️ LMI kodlu"
+ }
+}

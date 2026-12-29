@@ -1,0 +1,63 @@
+{
+ "tagline": "vojkrucoj kaj malnovaj aŭ lignaj preĝejoj",
+ "singular": "Sankta loko",
+ "fields": {
+  "historic": "Historia speco",
+  "building:material": "Materialo",
+  "material": "Materialo",
+  "denomination": "Konfesio",
+  "start_date": "Datiĝas de",
+  "ref:RO:lmi": "Heredaĵa kodo LMI",
+  "opening_hours": "Horaro"
+ },
+ "reports": {
+  "ok": "✅ Prizorgata",
+  "damaged": "🛠️ Bezonas riparon",
+  "missing": "❓ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Vojkrucoj kaj malnovaj preĝejoj",
+  "lead": "Vojkrucoj kaj lignaj, historiaj aŭ heredaĵaj preĝlokoj en Rumanio, el OpenStreetMap. Ne ĉiuj preĝejoj.",
+  "cards": [
+   [
+    "🪵",
+    "Malnova lignaĵo",
+    "Aparta filtrilo por lokoj mapigitaj kiel lignaj."
+   ],
+   [
+    "🛠️",
+    "Prizorgo",
+    "Notu, ke kruco bezonas riparon aŭ malaperis."
+   ]
+  ],
+  "faq": [
+   [
+    "Kial mankas kruco en mia vilaĝo?",
+    "Verŝajne ĝi ankoraŭ ne estas en OpenStreetMap. Vi povas aldoni ĝin en la aplikaĵo."
+   ],
+   [
+    "Ĉu ili estas malfermitaj?",
+    "La horaro aperas nur se mapigita. Demandu ĉe la paroĥo."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "vojkruco",
+  "wayside_shrine": "vojflanka sanktejeto",
+  "church": "preĝejo",
+  "monastery": "monaĥejo",
+  "wood": "ligno",
+  "stone": "ŝtono",
+  "metal": "metalo",
+  "romanian_orthodox": "rumana ortodoksa",
+  "greek_catholic": "grek-katolika",
+  "roman_catholic": "romkatolika",
+  "reformed": "reformita",
+  "yes": "jes"
+ },
+ "filters": {
+  "cross": "✝️ Vojkrucoj",
+  "wood": "🪵 Lignaj",
+  "lmi": "🏷️ Kun kodo LMI"
+ }
+}
