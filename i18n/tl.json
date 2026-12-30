@@ -1,0 +1,63 @@
+{
+ "tagline": "mga krus sa tabing-daan at luma o kahoy na simbahan",
+ "singular": "Sagradong lugar",
+ "fields": {
+  "historic": "Uri sa kasaysayan",
+  "building:material": "Materyal",
+  "material": "Materyal",
+  "denomination": "Denominasyon",
+  "start_date": "Mula pa noong",
+  "ref:RO:lmi": "Kodigo ng pamanang LMI",
+  "opening_hours": "Oras"
+ },
+ "reports": {
+  "ok": "✅ Inaalagaan",
+  "damaged": "🛠️ Kailangang ayusin",
+  "missing": "❓ Wala na roon"
+ },
+ "landing": {
+  "headline": "Mga krus sa tabing-daan at lumang simbahan",
+  "lead": "Mga krus sa tabing-daan at mga bahay-sambahang kahoy, makasaysayan o pamana sa Romania, mula sa OpenStreetMap. Hindi lahat ng simbahan.",
+  "cards": [
+   [
+    "🪵",
+    "Lumang kahoy",
+    "Hiwalay na filter para sa mga lugar na nai-mapa bilang kahoy."
+   ],
+   [
+    "🛠️",
+    "Pangangalaga",
+    "Itala na ang isang krus ay kailangang ayusin o wala na."
+   ]
+  ],
+  "faq": [
+   [
+    "Bakit wala ang krus sa aming nayon?",
+    "Malamang wala pa ito sa OpenStreetMap. Maaari mo itong idagdag sa app."
+   ],
+   [
+    "Bukas ba ang mga ito?",
+    "Lumalabas lang ang oras kung nai-mapa. Magtanong sa parokya."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "krus sa tabing-daan",
+  "wayside_shrine": "dambana sa tabing-daan",
+  "church": "simbahan",
+  "monastery": "monasteryo",
+  "wood": "kahoy",
+  "stone": "bato",
+  "metal": "metal",
+  "romanian_orthodox": "Ortodoksong Romanian",
+  "greek_catholic": "Katolikong Griyego",
+  "roman_catholic": "Katoliko Romano",
+  "reformed": "Reformed",
+  "yes": "oo"
+ },
+ "filters": {
+  "cross": "✝️ Mga krus sa tabing-daan",
+  "wood": "🪵 Kahoy",
+  "lmi": "🏷️ May kodigong LMI"
+ }
+}
