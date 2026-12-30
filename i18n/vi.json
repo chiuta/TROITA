@@ -1,0 +1,63 @@
+{
+ "tagline": "thánh giá ven đường và nhà thờ cổ hoặc bằng gỗ",
+ "singular": "Nơi linh thiêng",
+ "fields": {
+  "historic": "Loại di tích",
+  "building:material": "Chất liệu",
+  "material": "Chất liệu",
+  "denomination": "Giáo phái",
+  "start_date": "Niên đại",
+  "ref:RO:lmi": "Mã di sản LMI",
+  "opening_hours": "Giờ mở cửa"
+ },
+ "reports": {
+  "ok": "✅ Được chăm sóc",
+  "damaged": "🛠️ Cần sửa chữa",
+  "missing": "❓ Không còn ở đó"
+ },
+ "landing": {
+  "headline": "Thánh giá ven đường và nhà thờ cổ",
+  "lead": "Thánh giá ven đường và nơi thờ tự bằng gỗ, cổ hoặc di sản ở Romania, từ OpenStreetMap. Không phải mọi nhà thờ.",
+  "cards": [
+   [
+    "🪵",
+    "Gỗ cổ",
+    "Bộ lọc riêng cho nơi được ghi là bằng gỗ."
+   ],
+   [
+    "🛠️",
+    "Gìn giữ",
+    "Ghi nhận thánh giá cần sửa hoặc đã mất."
+   ]
+  ],
+  "faq": [
+   [
+    "Sao thiếu thánh giá ở làng tôi?",
+    "Có lẽ nó chưa có trên OpenStreetMap. Bạn có thể thêm trong ứng dụng."
+   ],
+   [
+    "Chúng có mở cửa không?",
+    "Giờ chỉ hiện nếu đã được ghi. Hãy hỏi giáo xứ."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "thánh giá ven đường",
+  "wayside_shrine": "miếu thờ ven đường",
+  "church": "nhà thờ",
+  "monastery": "tu viện",
+  "wood": "gỗ",
+  "stone": "đá",
+  "metal": "kim loại",
+  "romanian_orthodox": "Chính thống giáo Romania",
+  "greek_catholic": "Công giáo Hy Lạp",
+  "roman_catholic": "Công giáo La Mã",
+  "reformed": "Cải cách",
+  "yes": "có"
+ },
+ "filters": {
+  "cross": "✝️ Thánh giá ven đường",
+  "wood": "🪵 Bằng gỗ",
+  "lmi": "🏷️ Có mã LMI"
+ }
+}
