@@ -1,0 +1,63 @@
+{
+ "tagline": "bide-bazterreko gurutzeak eta eliza zaharrak edo egurrezkoak",
+ "singular": "Leku sakratua",
+ "fields": {
+  "historic": "Mota historikoa",
+  "building:material": "Materiala",
+  "material": "Materiala",
+  "denomination": "Konfesioa",
+  "start_date": "Data",
+  "ref:RO:lmi": "LMI ondare-kodea",
+  "opening_hours": "Ordutegia"
+ },
+ "reports": {
+  "ok": "✅ Zainduta",
+  "damaged": "🛠️ Konpondu beharra",
+  "missing": "❓ Jada ez dago"
+ },
+ "landing": {
+  "headline": "Bide-bazterreko gurutzeak eta eliza zaharrak",
+  "lead": "Errumaniako bide-bazterreko gurutzeak eta egurrezko, historiko edo ondarezko gurtza-lekuak, OpenStreetMap-etik. Ez eliza guztiak.",
+  "cards": [
+   [
+    "🪵",
+    "Egur zaharra",
+    "Egurrezko gisa mapatutako lekuetarako iragazki bereizia."
+   ],
+   [
+    "🛠️",
+    "Zaintza",
+    "Jakinarazi gurutze bat konpondu beharra dagoela edo desagertu dela."
+   ]
+  ],
+  "faq": [
+   [
+    "Zergatik falta da nire herriko gurutze bat?",
+    "Ziurrenik ez dago oraindik OpenStreetMap-en. Aplikazioan gehi dezakezu."
+   ],
+   [
+    "Irekita daude?",
+    "Ordutegia mapatuta badago bakarrik agertzen da. Galdetu parrokian."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "bide-bazterreko gurutzea",
+  "wayside_shrine": "bide-bazterreko santutegia",
+  "church": "eliza",
+  "monastery": "monasterioa",
+  "wood": "egurra",
+  "stone": "harria",
+  "metal": "metala",
+  "romanian_orthodox": "Errumaniar ortodoxoa",
+  "greek_catholic": "Greziar katolikoa",
+  "roman_catholic": "Erromatar katolikoa",
+  "reformed": "Erreformatua",
+  "yes": "bai"
+ },
+ "filters": {
+  "cross": "✝️ Bide-bazterreko gurutzeak",
+  "wood": "🪵 Egurrezkoa",
+  "lmi": "🏷️ LMI kodearekin"
+ }
+}

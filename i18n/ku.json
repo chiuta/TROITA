@@ -1,0 +1,63 @@
+{
+ "tagline": "xaçên rêkeviyan û dêrên kevn an darîn",
+ "singular": "Cihê pîroz",
+ "fields": {
+  "historic": "Cureyê dîrokî",
+  "building:material": "Madde",
+  "material": "Madde",
+  "denomination": "Mezheb",
+  "start_date": "Ji dîroka",
+  "ref:RO:lmi": "Koda mîrateyê LMI",
+  "opening_hours": "Demjimêr"
+ },
+ "reports": {
+  "ok": "✅ Lê tê nêrîn",
+  "damaged": "🛠️ Tamîr pêwîst e",
+  "missing": "❓ Êdî li wir tune"
+ },
+ "landing": {
+  "headline": "Xaçên rêkeviyan û dêrên kevn",
+  "lead": "Xaçên rêkeviyan û cihên îbadetê yên darîn, dîrokî an mîrateyî li Romanyayê, ji OpenStreetMap. Ne her dêr.",
+  "cards": [
+   [
+    "🪵",
+    "Avahiyên darîn ên kevn",
+    "Parzûneke cuda ji bo cihên ku wek darîn hatine nexşekirin."
+   ],
+   [
+    "🛠️",
+    "Lênêrîn",
+    "Ragihîne ku xaçek tamîr dixwaze an wenda bûye."
+   ]
+  ],
+  "faq": [
+   [
+    "Çima xaçek li gundê min kêm e?",
+    "Dibe ku hîn li OpenStreetMap tune be. Tu dikarî di sepanê de zêde bikî."
+   ],
+   [
+    "Vekirî ne?",
+    "Demjimêr tenê xuya dibin heke hatibin nexşekirin. Ji dêrê herêmî bipirse."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "xaça rêkeviyan",
+  "wayside_shrine": "ziyareta ber rê",
+  "church": "dêr",
+  "monastery": "manastir",
+  "wood": "dar",
+  "stone": "kevir",
+  "metal": "metal",
+  "romanian_orthodox": "Ortodoks ên romanî",
+  "greek_catholic": "Katolîk ên yewnanî",
+  "roman_catholic": "Katolîk ên romî",
+  "reformed": "Reformkirî",
+  "yes": "erê"
+ },
+ "filters": {
+  "cross": "✝️ Xaçên rêkeviyan",
+  "wood": "🪵 Darîn",
+  "lmi": "🏷️ Bi koda LMI"
+ }
+}

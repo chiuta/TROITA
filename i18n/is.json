@@ -1,0 +1,63 @@
+{
+ "tagline": "vegkrossar og gamlar kirkjur eða timburkirkjur",
+ "singular": "Helgistaður",
+ "fields": {
+  "historic": "Söguleg tegund",
+  "building:material": "Efni",
+  "material": "Efni",
+  "denomination": "Kirkjudeild",
+  "start_date": "Frá árinu",
+  "ref:RO:lmi": "LMI-minjanúmer",
+  "opening_hours": "Opnunartími"
+ },
+ "reports": {
+  "ok": "✅ Vel við haldið",
+  "damaged": "🛠️ Þarfnast viðgerðar",
+  "missing": "❓ Ekki lengur þarna"
+ },
+ "landing": {
+  "headline": "Vegkrossar og gamlar kirkjur",
+  "lead": "Vegkrossar og guðshús úr timbri, með sögulegt gildi eða minjagildi í Rúmeníu, úr OpenStreetMap. Ekki allar kirkjur.",
+  "cards": [
+   [
+    "🪵",
+    "Gamalt timbur",
+    "Sérstök sía fyrir staði sem skráðir eru úr timbri."
+   ],
+   [
+    "🛠️",
+    "Umhirða",
+    "Láttu vita ef kross þarfnast viðgerðar eða er horfinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvers vegna vantar kross í þorpinu mínu?",
+    "Hann er líklega ekki enn á OpenStreetMap. Þú getur bætt honum við í appinu."
+   ],
+   [
+    "Eru þær opnar?",
+    "Opnunartími birtist aðeins ef hann er skráð. Spyrðu hjá sókninni."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "vegkross",
+  "wayside_shrine": "vegaskrín",
+  "church": "kirkja",
+  "monastery": "klaustur",
+  "wood": "viður",
+  "stone": "steinn",
+  "metal": "málmur",
+  "romanian_orthodox": "Rúmenska rétttrúnaðarkirkjan",
+  "greek_catholic": "Grísk-kaþólska kirkjan",
+  "roman_catholic": "Rómversk-kaþólska kirkjan",
+  "reformed": "Siðbótarkirkjan",
+  "yes": "já"
+ },
+ "filters": {
+  "cross": "✝️ Vegkrossar",
+  "wood": "🪵 Úr timbri",
+  "lmi": "🏷️ Með LMI-númeri"
+ }
+}

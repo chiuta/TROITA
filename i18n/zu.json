@@ -1,0 +1,63 @@
+{
+ "tagline": "iziphambano zaseceleni komgwaqo namasonto amadala noma okhuni",
+ "singular": "Indawo engcwele",
+ "fields": {
+  "historic": "Uhlobo lomlando",
+  "building:material": "Izinto elakhiwe ngazo",
+  "material": "Izinto elakhiwe ngazo",
+  "denomination": "Ihlelo lenkolo",
+  "start_date": "Kusukela ngonyaka",
+  "ref:RO:lmi": "Ikhodi yamagugu ye-LMI",
+  "opening_hours": "Amahora"
+ },
+ "reports": {
+  "ok": "✅ Iyanakekelwa",
+  "damaged": "🛠️ Idinga ukulungiswa",
+  "missing": "❓ Alisekho lapho"
+ },
+ "landing": {
+  "headline": "Iziphambano zaseceleni komgwaqo namasonto amadala",
+  "lead": "Iziphambano zaseceleni komgwaqo nezindawo zokukhulekela zokhuni, zomlando noma eziyigugu eRomania, ezivela ku-OpenStreetMap. Akuwona wonke amasonto.",
+  "cards": [
+   [
+    "🪵",
+    "Ukhuni oludala",
+    "Isihlungi esihlukile sezindawo ezimakwe njengezakhiwe ngokhuni."
+   ],
+   [
+    "🛠️",
+    "Ukunakekelwa",
+    "Bika ukuthi isiphambano sidinga ukulungiswa noma asisekho."
+   ]
+  ],
+  "faq": [
+   [
+    "Kungani isiphambano sasemzaneni wangakithi singaveli?",
+    "Cishe asikakabi ku-OpenStreetMap. Ungasingeza ku-app."
+   ],
+   [
+    "Ingabe zivuliwe?",
+    "Amahora avela kuphela uma efakiwe emephini. Buza kwiparishi."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "isiphambano saseceleni komgwaqo",
+  "wayside_shrine": "indawo encane yokukhulekela yaseceleni komgwaqo",
+  "church": "isonto",
+  "monastery": "isigodlo sezindela",
+  "wood": "ukhuni",
+  "stone": "itshe",
+  "metal": "insimbi",
+  "romanian_orthodox": "i-Romanian Orthodox",
+  "greek_catholic": "i-Greek Catholic",
+  "roman_catholic": "i-Roman Catholic",
+  "reformed": "i-Reformed",
+  "yes": "yebo"
+ },
+ "filters": {
+  "cross": "✝️ Iziphambano zaseceleni komgwaqo",
+  "wood": "🪵 Okhuni",
+  "lmi": "🏷️ Ezinekhodi ye-LMI"
+ }
+}

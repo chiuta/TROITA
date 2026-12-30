@@ -1,0 +1,63 @@
+{
+ "tagline": "gicciyen bakin hanya da tsofaffin majami'u ko na katako",
+ "singular": "Wuri mai tsarki",
+ "fields": {
+  "historic": "Irin tarihi",
+  "building:material": "Kayan da aka yi shi",
+  "material": "Kayan da aka yi shi",
+  "denomination": "Ɗariƙa",
+  "start_date": "Ya samo asali daga",
+  "ref:RO:lmi": "Lambar gadon tarihi ta LMI",
+  "opening_hours": "Lokutan aiki"
+ },
+ "reports": {
+  "ok": "✅ Ana kula da shi",
+  "damaged": "🛠️ Yana buƙatar gyara",
+  "missing": "❓ Ba ya nan kuma"
+ },
+ "landing": {
+  "headline": "Gicciyen bakin hanya da tsofaffin majami'u",
+  "lead": "Gicciyen bakin hanya da wuraren ibada na katako, na tarihi ko na gado a Romania, daga OpenStreetMap. Ba kowace majami'a ba.",
+  "cards": [
+   [
+    "🪵",
+    "Tsohon katako",
+    "Matata ta daban don wuraren da aka sa a taswira a matsayin na katako."
+   ],
+   [
+    "🛠️",
+    "Kulawa",
+    "Nuna cewa gicciye yana buƙatar gyara ko ya ɓace."
+   ]
+  ],
+  "faq": [
+   [
+    "Me ya sa babu wani gicciye na ƙauyena?",
+    "Mai yiwuwa bai shiga OpenStreetMap ba tukuna. Za ka iya ƙara shi a manhajar."
+   ],
+   [
+    "Suna a buɗe?",
+    "Lokutan aiki suna bayyana ne kawai idan an sa su a taswira. Tambayi a cocin unguwar."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "gicciyen bakin hanya",
+  "wayside_shrine": "ɗakin ibada na bakin hanya",
+  "church": "majami'a",
+  "monastery": "gidan sufaye",
+  "wood": "itace",
+  "stone": "dutse",
+  "metal": "ƙarfe",
+  "romanian_orthodox": "Orthodox na Romania",
+  "greek_catholic": "Katolika na Girka",
+  "roman_catholic": "Katolika na Roma",
+  "reformed": "Reformed",
+  "yes": "eh"
+ },
+ "filters": {
+  "cross": "✝️ Gicciyen bakin hanya",
+  "wood": "🪵 Na katako",
+  "lmi": "🏷️ Mai lambar LMI"
+ }
+}

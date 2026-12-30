@@ -1,0 +1,63 @@
+{
+ "tagline": "yolkənarı xaçlar və qədim və ya taxta kilsələr",
+ "singular": "Müqəddəs yer",
+ "fields": {
+  "historic": "Tarixi növ",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Konfessiya",
+  "start_date": "Yaranma tarixi",
+  "ref:RO:lmi": "LMI irs kodu",
+  "opening_hours": "İş saatları"
+ },
+ "reports": {
+  "ok": "✅ Baxımlıdır",
+  "damaged": "🛠️ Təmirə ehtiyacı var",
+  "missing": "❓ Artıq orada deyil"
+ },
+ "landing": {
+  "headline": "Yolkənarı xaçlar və qədim kilsələr",
+  "lead": "OpenStreetMap-dən Rumıniyadakı yolkənarı xaçlar və taxta, tarixi və ya irs siyahısındakı ibadət yerləri. Hər kilsə deyil.",
+  "cards": [
+   [
+    "🪵",
+    "Qədim taxta",
+    "Taxta kimi xəritəyə salınmış yerlər üçün ayrıca filtr."
+   ],
+   [
+    "🛠️",
+    "Qayğı",
+    "Xaçın təmirə ehtiyacı olduğunu və ya yox olduğunu qeyd edin."
+   ]
+  ],
+  "faq": [
+   [
+    "Kəndimdəki xaç niyə göstərilmir?",
+    "Yəqin ki, hələ OpenStreetMap-də yoxdur. Onu tətbiqdə əlavə edə bilərsiniz."
+   ],
+   [
+    "Onlar açıqdırmı?",
+    "İş saatları yalnız xəritəyə salınıbsa görünür. Kilsə icmasından soruşun."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "yolkənarı xaç",
+  "wayside_shrine": "yolkənarı ziyarətgah",
+  "church": "kilsə",
+  "monastery": "monastır",
+  "wood": "taxta",
+  "stone": "daş",
+  "metal": "metal",
+  "romanian_orthodox": "Rumın Pravoslav",
+  "greek_catholic": "Yunan Katolik",
+  "roman_catholic": "Roma Katolik",
+  "reformed": "İslahatçı",
+  "yes": "bəli"
+ },
+ "filters": {
+  "cross": "✝️ Yolkənarı xaçlar",
+  "wood": "🪵 Taxta",
+  "lmi": "🏷️ LMI kodu olanlar"
+ }
+}

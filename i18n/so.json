@@ -1,0 +1,63 @@
+{
+ "tagline": "saliibyada waddada iyo kaniisadaha duugga ah ama qoriga ah",
+ "singular": "Goob barakaysan",
+ "fields": {
+  "historic": "Nooca taariikhiga ah",
+  "building:material": "Walaxda",
+  "material": "Walaxda",
+  "denomination": "Mad-habta",
+  "start_date": "Waxay taariikhdeedu tahay",
+  "ref:RO:lmi": "Koodka dhaxalka LMI",
+  "opening_hours": "Saacadaha"
+ },
+ "reports": {
+  "ok": "✅ Waa la daryeelaa",
+  "damaged": "🛠️ Wuxuu u baahan yahay dayactir",
+  "missing": "❓ Hadda halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Saliibyada waddada iyo kaniisadaha duugga ah",
+  "lead": "Saliibyada waddada iyo goobaha cibaadada ee qoriga ah, taariikhiga ah ama dhaxalka ah ee Romania, oo laga soo qaatay OpenStreetMap. Maaha kaniisad kasta.",
+  "cards": [
+   [
+    "🪵",
+    "Qori qadiimi ah",
+    "Shaandho gaar ah oo goobaha loo calaamadiyay inay qori yihiin."
+   ],
+   [
+    "🛠️",
+    "Daryeel",
+    "Diiwaangeli in saliib u baahan tahay dayactir ama maqan tahay."
+   ]
+  ],
+  "faq": [
+   [
+    "Maxay saliib tuuladayda ku taal u maqan tahay?",
+    "Waxay u badan tahay inaysan weli OpenStreetMap ku jirin. App-ka ayaad ku dari kartaa."
+   ],
+   [
+    "Ma furan yihiin?",
+    "Saacaduhu waxay soo muuqdaan kaliya haddii lagu daray khariidadda. Weydii kaniisadda xaafadda."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "saliib waddo",
+  "wayside_shrine": "meel cibaado oo waddo dhinaceeda ah",
+  "church": "kaniisad",
+  "monastery": "deyr rahbaan",
+  "wood": "qori",
+  "stone": "dhagax",
+  "metal": "bir",
+  "romanian_orthodox": "Orthodox Romanian",
+  "greek_catholic": "Katooliga Giriigga",
+  "roman_catholic": "Katooliga Roomaanka",
+  "reformed": "Reformed (Borotestaan)",
+  "yes": "haa"
+ },
+ "filters": {
+  "cross": "✝️ Saliibyada waddada",
+  "wood": "🪵 Qori",
+  "lmi": "🏷️ Leh koodka LMI"
+ }
+}

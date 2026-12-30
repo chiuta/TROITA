@@ -1,0 +1,63 @@
+{
+ "tagline": "Weekräizer an al oder hëlze Kierchen",
+ "singular": "Helleg Plaz",
+ "fields": {
+  "historic": "Historeschen Typ",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Konfessioun",
+  "start_date": "Datéiert vu",
+  "ref:RO:lmi": "LMI-Patrimoinescode",
+  "opening_hours": "Ëffnungszäiten"
+ },
+ "reports": {
+  "ok": "✅ Gutt ënnerhalen",
+  "damaged": "🛠️ Muss gefléckt ginn",
+  "missing": "❓ Net méi do"
+ },
+ "landing": {
+  "headline": "Weekräizer an al Kierchen",
+  "lead": "Weekräizer a Gotteshaiser aus Holz, historesch oder ënner Denkmalschutz a Rumänien, aus OpenStreetMap. Net all Kierch.",
+  "cards": [
+   [
+    "🪵",
+    "Aalt Holz",
+    "En eegene Filter fir Plazen, déi als Holzbau kartéiert sinn."
+   ],
+   [
+    "🛠️",
+    "Fleeg",
+    "Mellt, datt e Kräiz gefléckt muss ginn oder fort ass."
+   ]
+  ],
+  "faq": [
+   [
+    "Firwat feelt e Kräiz a mengem Duerf?",
+    "Et ass wahrscheinlech nach net op OpenStreetMap. Dir kënnt et an der App derbäisetzen."
+   ],
+   [
+    "Si se op?",
+    "Ëffnungszäite ginn nëmmen ugewisen, wa se kartéiert sinn. Frot an der Par no."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "Weekräiz",
+  "wayside_shrine": "Weekapell",
+  "church": "Kierch",
+  "monastery": "Klouschter",
+  "wood": "Holz",
+  "stone": "Steen",
+  "metal": "Metall",
+  "romanian_orthodox": "Rumänesch-orthodox",
+  "greek_catholic": "Griichesch-kathoulesch",
+  "roman_catholic": "Réimesch-kathoulesch",
+  "reformed": "Reforméiert",
+  "yes": "jo"
+ },
+ "filters": {
+  "cross": "✝️ Weekräizer",
+  "wood": "🪵 Aus Holz",
+  "lmi": "🏷️ Mat LMI-Code"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "tagline": "croesau min ffordd ac eglwysi hen neu bren",
+ "singular": "Man cysegredig",
+ "fields": {
+  "historic": "Math hanesyddol",
+  "building:material": "Deunydd",
+  "material": "Deunydd",
+  "denomination": "Enwad",
+  "start_date": "Yn dyddio o",
+  "ref:RO:lmi": "Cod treftadaeth LMI",
+  "opening_hours": "Oriau"
+ },
+ "reports": {
+  "ok": "✅ Yn cael gofal",
+  "damaged": "🛠️ Angen ei atgyweirio",
+  "missing": "❓ Ddim yno bellach"
+ },
+ "landing": {
+  "headline": "Croesau min ffordd a hen eglwysi",
+  "lead": "Croesau min ffordd ac addoldai pren, hanesyddol neu dreftadaeth yn Rwmania, o OpenStreetMap. Nid pob eglwys.",
+  "cards": [
+   [
+    "🪵",
+    "Hen bren",
+    "Hidlydd ar wahân ar gyfer lleoedd a fapiwyd fel rhai pren."
+   ],
+   [
+    "🛠️",
+    "Gofal",
+    "Nodwch fod angen atgyweirio croes neu ei bod wedi mynd."
+   ]
+  ],
+  "faq": [
+   [
+    "Pam fod croes yn fy mhentref ar goll?",
+    "Mae'n debyg nad yw ar OpenStreetMap eto. Gallwch ei hychwanegu yn yr ap."
+   ],
+   [
+    "Ydyn nhw ar agor?",
+    "Dim ond os ydynt wedi'u mapio mae oriau'n ymddangos. Holwch yn y plwyf."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "croes min ffordd",
+  "wayside_shrine": "creirfa min ffordd",
+  "church": "eglwys",
+  "monastery": "mynachlog",
+  "wood": "pren",
+  "stone": "carreg",
+  "metal": "metel",
+  "romanian_orthodox": "Uniongred Rwmanaidd",
+  "greek_catholic": "Catholig Groegaidd",
+  "roman_catholic": "Catholig Rhufeinig",
+  "reformed": "Diwygiedig",
+  "yes": "ie"
+ },
+ "filters": {
+  "cross": "✝️ Croesau min ffordd",
+  "wood": "🪵 Pren",
+  "lmi": "🏷️ Â chod LMI"
+ }
+}

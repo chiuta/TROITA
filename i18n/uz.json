@@ -1,0 +1,63 @@
+{
+ "tagline": "yoʻl boʻyidagi xochlar va qadimiy yoki yogʻoch cherkovlar",
+ "singular": "Muqaddas joy",
+ "fields": {
+  "historic": "Tarixiy turi",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Konfessiya",
+  "start_date": "Yaratilgan sanasi",
+  "ref:RO:lmi": "LMI meros kodi",
+  "opening_hours": "Ish vaqti"
+ },
+ "reports": {
+  "ok": "✅ Qarovda",
+  "damaged": "🛠️ Taʼmirga muhtoj",
+  "missing": "❓ Endi u yerda yoʻq"
+ },
+ "landing": {
+  "headline": "Yoʻl boʻyidagi xochlar va qadimiy cherkovlar",
+  "lead": "OpenStreetMapʼdan olingan Ruminiyadagi yoʻl boʻyi xochlari hamda yogʻoch, tarixiy yoki meros hisoblangan ibodatgohlar. Barcha cherkovlar emas.",
+  "cards": [
+   [
+    "🪵",
+    "Qadimiy yogʻoch inshootlar",
+    "Yogʻochdan deb belgilangan joylar uchun alohida filtr."
+   ],
+   [
+    "🛠️",
+    "Gʻamxoʻrlik",
+    "Xoch taʼmirga muhtoj yoki yoʻq boʻlganini qayd eting."
+   ]
+  ],
+  "faq": [
+   [
+    "Nega qishlogʻimdagi xoch xaritada yoʻq?",
+    "Ehtimol, u hali OpenStreetMapʼda yoʻq. Uni ilovada qoʻshishingiz mumkin."
+   ],
+   [
+    "Ular ochiqmi?",
+    "Ish vaqti faqat xaritaga kiritilgan boʻlsa koʻrinadi. Cherkov jamoasidan soʻrang."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "yoʻl boʻyidagi xoch",
+  "wayside_shrine": "yoʻl boʻyidagi ziyoratxona",
+  "church": "cherkov",
+  "monastery": "monastir",
+  "wood": "yogʻoch",
+  "stone": "tosh",
+  "metal": "metall",
+  "romanian_orthodox": "Rumin pravoslav",
+  "greek_catholic": "Yunon-katolik",
+  "roman_catholic": "Rim-katolik",
+  "reformed": "Islohotchi (kalvinist)",
+  "yes": "ha"
+ },
+ "filters": {
+  "cross": "✝️ Yoʻl boʻyi xochlari",
+  "wood": "🪵 Yogʻochdan",
+  "lmi": "🏷️ LMI kodli"
+ }
+}

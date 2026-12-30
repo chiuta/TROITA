@@ -1,0 +1,63 @@
+{
+ "tagline": "àwọn àgbélébùú ẹ̀bá ọ̀nà àti ṣọ́ọ̀ṣì àtijọ́ tàbí onígi",
+ "singular": "Ibi mímọ́",
+ "fields": {
+  "historic": "Irú ìtàn",
+  "building:material": "Ohun tí a fi ṣe é",
+  "material": "Ohun tí a fi ṣe é",
+  "denomination": "Ẹ̀ka ìjọ",
+  "start_date": "Ó wà láti",
+  "ref:RO:lmi": "Kóòdù ohun àjogúnbá LMI",
+  "opening_hours": "Àwọn wákàtí"
+ },
+ "reports": {
+  "ok": "✅ A ń tọ́jú rẹ̀",
+  "damaged": "🛠️ Ó nílò àtúnṣe",
+  "missing": "❓ Kò sí níbẹ̀ mọ́"
+ },
+ "landing": {
+  "headline": "Àwọn àgbélébùú ẹ̀bá ọ̀nà àti ṣọ́ọ̀ṣì àtijọ́",
+  "lead": "Àwọn àgbélébùú ẹ̀bá ọ̀nà àti ilé ìjọsìn onígi, ti ìtàn tàbí ti àjogúnbá ní Romania, láti OpenStreetMap. Kì í ṣe gbogbo ṣọ́ọ̀ṣì.",
+  "cards": [
+   [
+    "🪵",
+    "Igi àtijọ́",
+    "Asẹ́ ọ̀tọ̀ fún àwọn ibi tí a fi sórí máàpù gẹ́gẹ́ bí onígi."
+   ],
+   [
+    "🛠️",
+    "Ìtọ́jú",
+    "Ṣàkíyèsí pé àgbélébùú kan nílò àtúnṣe tàbí kò sí mọ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Kí ló dé tí àgbélébùú kan ní abúlé mi kò fi hàn?",
+    "Ó ṣeé ṣe kí ó má tíì sí lórí OpenStreetMap. O lè fi kún un nínú áàpù."
+   ],
+   [
+    "Ṣé wọ́n ṣí?",
+    "Àwọn wákàtí máa ń hàn tí a bá fi wọ́n sórí máàpù nìkan. Béèrè ní parish náà."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "àgbélébùú ẹ̀bá ọ̀nà",
+  "wayside_shrine": "ojúbọ ẹ̀bá ọ̀nà",
+  "church": "ṣọ́ọ̀ṣì",
+  "monastery": "ilé àwọn onísìn (monastery)",
+  "wood": "igi",
+  "stone": "òkúta",
+  "metal": "irin",
+  "romanian_orthodox": "Orthodox ti Romania",
+  "greek_catholic": "Kátólíìkì Gíríìkì",
+  "roman_catholic": "Kátólíìkì Róòmù",
+  "reformed": "Reformed",
+  "yes": "bẹ́ẹ̀ni"
+ },
+ "filters": {
+  "cross": "✝️ Àwọn àgbélébùú ẹ̀bá ọ̀nà",
+  "wood": "🪵 Onígi",
+  "lmi": "🏷️ Pẹ̀lú kóòdù LMI"
+ }
+}

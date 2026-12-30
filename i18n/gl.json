@@ -1,0 +1,63 @@
+{
+ "tagline": "cruceiros e igrexas antigas ou de madeira",
+ "singular": "Lugar sagrado",
+ "fields": {
+  "historic": "Tipo histórico",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Confesión",
+  "start_date": "Data de",
+  "ref:RO:lmi": "Código de patrimonio LMI",
+  "opening_hours": "Horario"
+ },
+ "reports": {
+  "ok": "✅ Ben coidado",
+  "damaged": "🛠️ Precisa reparación",
+  "missing": "❓ Xa non está"
+ },
+ "landing": {
+  "headline": "Cruceiros e igrexas antigas",
+  "lead": "Cruces de camiño e lugares de culto de madeira, históricos ou patrimoniais de Romanía, segundo OpenStreetMap. Non todas as igrexas.",
+  "cards": [
+   [
+    "🪵",
+    "Madeira antiga",
+    "Un filtro á parte para os lugares cartografados como de madeira."
+   ],
+   [
+    "🛠️",
+    "Coidado",
+    "Avisa de que unha cruz precisa reparación ou desapareceu."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que falta unha cruz da miña aldea?",
+    "Probablemente aínda non está en OpenStreetMap. Podes engadila na aplicación."
+   ],
+   [
+    "Están abertas?",
+    "O horario só aparece se está cartografado. Pregunta na parroquia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "cruz de camiño",
+  "wayside_shrine": "peto de ánimas",
+  "church": "igrexa",
+  "monastery": "mosteiro",
+  "wood": "madeira",
+  "stone": "pedra",
+  "metal": "metal",
+  "romanian_orthodox": "Ortodoxa romanesa",
+  "greek_catholic": "Greco-católica",
+  "roman_catholic": "Católica romana",
+  "reformed": "Reformada",
+  "yes": "si"
+ },
+ "filters": {
+  "cross": "✝️ Cruces de camiño",
+  "wood": "🪵 De madeira",
+  "lmi": "🏷️ Con código LMI"
+ }
+}
