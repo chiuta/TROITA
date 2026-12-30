@@ -1,0 +1,63 @@
+{
+ "tagline": "creus de terme i esglésies antigues o de fusta",
+ "singular": "Lloc sagrat",
+ "fields": {
+  "historic": "Tipus històric",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Confessió",
+  "start_date": "Època",
+  "ref:RO:lmi": "Codi patrimonial LMI",
+  "opening_hours": "Horari"
+ },
+ "reports": {
+  "ok": "✅ Ben cuidat",
+  "damaged": "🛠️ Cal reparar",
+  "missing": "❓ Ja no hi és"
+ },
+ "landing": {
+  "headline": "Creus de camí i esglésies antigues",
+  "lead": "Creus de camí i llocs de culte de fusta, històrics o patrimonials de Romania, des d'OpenStreetMap. No totes les esglésies.",
+  "cards": [
+   [
+    "🪵",
+    "Fusta antiga",
+    "Filtre propi per a llocs marcats com de fusta."
+   ],
+   [
+    "🛠️",
+    "Cura",
+    "Anoteu una creu que cal reparar o que ha desaparegut."
+   ]
+  ],
+  "faq": [
+   [
+    "Per què falta la creu del meu poble?",
+    "Probablement encara no és a OpenStreetMap. La podeu afegir a l'aplicació."
+   ],
+   [
+    "Estan obertes?",
+    "L'horari només surt si està cartografiat. Pregunteu a la parròquia."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "creu de camí",
+  "wayside_shrine": "capelleta de camí",
+  "church": "església",
+  "monastery": "monestir",
+  "wood": "fusta",
+  "stone": "pedra",
+  "metal": "metall",
+  "romanian_orthodox": "Ortodoxa romanesa",
+  "greek_catholic": "Grecocatòlica",
+  "roman_catholic": "Catòlica romana",
+  "reformed": "Reformada",
+  "yes": "sí"
+ },
+ "filters": {
+  "cross": "✝️ Creus de camí",
+  "wood": "🪵 De fusta",
+  "lmi": "🏷️ Amb codi LMI"
+ }
+}
