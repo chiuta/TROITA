@@ -1,0 +1,63 @@
+{
+ "tagline": "misalaba ya njiani na makanisa ya kale au ya mbao",
+ "singular": "Mahali patakatifu",
+ "fields": {
+  "historic": "Aina ya kihistoria",
+  "building:material": "Nyenzo",
+  "material": "Nyenzo",
+  "denomination": "Dhehebu",
+  "start_date": "Ya tangu",
+  "ref:RO:lmi": "Msimbo wa urithi LMI",
+  "opening_hours": "Saa za kazi"
+ },
+ "reports": {
+  "ok": "✅ Inatunzwa",
+  "damaged": "🛠️ Inahitaji matengenezo",
+  "missing": "❓ Halipo tena"
+ },
+ "landing": {
+  "headline": "Misalaba ya njiani na makanisa ya kale",
+  "lead": "Misalaba ya njiani na nyumba za ibada za mbao, za kihistoria au za urithi nchini Romania, kutoka OpenStreetMap. Si kila kanisa.",
+  "cards": [
+   [
+    "🪵",
+    "Mbao za kale",
+    "Kichujio tofauti cha mahali palipochorwa kuwa pa mbao."
+   ],
+   [
+    "🛠️",
+    "Utunzaji",
+    "Andika kwamba msalaba unahitaji matengenezo au umetoweka."
+   ]
+  ],
+  "faq": [
+   [
+    "Kwa nini msalaba wa kijijini kwetu unakosekana?",
+    "Huenda bado haumo katika OpenStreetMap. Unaweza kuuongeza katika programu."
+   ],
+   [
+    "Je, ziko wazi?",
+    "Saa zinaonekana tu kama zimechorwa. Uliza parokiani."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "msalaba wa njiani",
+  "wayside_shrine": "kihekalu cha njiani",
+  "church": "kanisa",
+  "monastery": "monasteri",
+  "wood": "mbao",
+  "stone": "jiwe",
+  "metal": "chuma",
+  "romanian_orthodox": "Waorthodoksi wa Romania",
+  "greek_catholic": "Wakatoliki wa Kigiriki",
+  "roman_catholic": "Wakatoliki wa Kirumi",
+  "reformed": "Wareformati",
+  "yes": "ndiyo"
+ },
+ "filters": {
+  "cross": "✝️ Misalaba ya njiani",
+  "wood": "🪵 Za mbao",
+  "lmi": "🏷️ Yenye msimbo LMI"
+ }
+}
