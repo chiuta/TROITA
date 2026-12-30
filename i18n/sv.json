@@ -1,0 +1,63 @@
+{
+ "tagline": "vägkors och gamla kyrkor eller träkyrkor",
+ "singular": "Helig plats",
+ "fields": {
+  "historic": "Historisk typ",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Samfund",
+  "start_date": "Daterad",
+  "ref:RO:lmi": "LMI-kod för kulturarv",
+  "opening_hours": "Öppettider"
+ },
+ "reports": {
+  "ok": "✅ Välskött",
+  "damaged": "🛠️ Behöver lagas",
+  "missing": "❓ Finns inte längre"
+ },
+ "landing": {
+  "headline": "Vägkors och gamla kyrkor",
+  "lead": "Vägkors och trä-, historiska eller kulturminnesmärkta gudshus i Rumänien från OpenStreetMap. Inte varje kyrka.",
+  "cards": [
+   [
+    "🪵",
+    "Gammalt timmer",
+    "Ett eget filter för platser kartlagda som träbyggnader."
+   ],
+   [
+    "🛠️",
+    "Omsorg",
+    "Notera att ett kors behöver lagas eller är borta."
+   ]
+  ],
+  "faq": [
+   [
+    "Varför saknas ett kors i min by?",
+    "Det finns troligen inte i OpenStreetMap än. Du kan lägga till det i appen."
+   ],
+   [
+    "Är de öppna?",
+    "Tider visas bara om de är kartlagda. Fråga i församlingen."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "vägkors",
+  "wayside_shrine": "vägkapell",
+  "church": "kyrka",
+  "monastery": "kloster",
+  "wood": "trä",
+  "stone": "sten",
+  "metal": "metall",
+  "romanian_orthodox": "Rumänsk-ortodox",
+  "greek_catholic": "Grekisk-katolsk",
+  "roman_catholic": "Romersk-katolsk",
+  "reformed": "Reformert",
+  "yes": "ja"
+ },
+ "filters": {
+  "cross": "✝️ Vägkors",
+  "wood": "🪵 Av trä",
+  "lmi": "🏷️ Med LMI-kod"
+ }
+}

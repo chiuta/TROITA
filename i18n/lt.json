@@ -1,0 +1,63 @@
+{
+ "tagline": "pakelės kryžiai ir senos ar medinės bažnyčios",
+ "singular": "Šventa vieta",
+ "fields": {
+  "historic": "Istorinis tipas",
+  "building:material": "Medžiaga",
+  "material": "Medžiaga",
+  "denomination": "Konfesija",
+  "start_date": "Datuojama",
+  "ref:RO:lmi": "LMI paveldo kodas",
+  "opening_hours": "Darbo laikas"
+ },
+ "reports": {
+  "ok": "✅ Prižiūrima",
+  "damaged": "🛠️ Reikia remonto",
+  "missing": "❓ Nebėra"
+ },
+ "landing": {
+  "headline": "Pakelės kryžiai ir senos bažnyčios",
+  "lead": "Pakelės kryžiai ir medinės, istorinės ar paveldo šventyklos Rumunijoje iš OpenStreetMap. Ne visos bažnyčios.",
+  "cards": [
+   [
+    "🪵",
+    "Senoji medinė statyba",
+    "Atskiras mediniais sužymėtų objektų filtras."
+   ],
+   [
+    "🛠️",
+    "Rūpestis",
+    "Pažymėkite, kad kryžių reikia taisyti arba jis dingo."
+   ]
+  ],
+  "faq": [
+   [
+    "Kodėl trūksta mano kaimo kryžiaus?",
+    "Tikriausiai jo dar nėra OpenStreetMap. Galite pridėti programėlėje."
+   ],
+   [
+    "Ar jos atidarytos?",
+    "Laikas rodomas tik jei sužymėtas. Klauskite parapijoje."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "pakelės kryžius",
+  "wayside_shrine": "koplytėlė",
+  "church": "bažnyčia",
+  "monastery": "vienuolynas",
+  "wood": "mediena",
+  "stone": "akmuo",
+  "metal": "metalas",
+  "romanian_orthodox": "Rumunų stačiatikių",
+  "greek_catholic": "Graikų katalikų",
+  "roman_catholic": "Romos katalikų",
+  "reformed": "Reformatų",
+  "yes": "taip"
+ },
+ "filters": {
+  "cross": "✝️ Pakelės kryžiai",
+  "wood": "🪵 Medinės",
+  "lmi": "🏷️ Su LMI kodu"
+ }
+}

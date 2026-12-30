@@ -1,0 +1,63 @@
+{
+ "tagline": "crosa cois bóthair agus seaneaglaisí nó eaglaisí adhmaid",
+ "singular": "Áit naofa",
+ "fields": {
+  "historic": "Cineál stairiúil",
+  "building:material": "Ábhar",
+  "material": "Ábhar",
+  "denomination": "Sainchreideamh",
+  "start_date": "Dáta an tsaothair",
+  "ref:RO:lmi": "Cód oidhreachta LMI",
+  "opening_hours": "Uaireanta"
+ },
+ "reports": {
+  "ok": "✅ Cóir mhaith air",
+  "damaged": "🛠️ Deisiú de dhíth",
+  "missing": "❓ Níl sé ann níos mó"
+ },
+ "landing": {
+  "headline": "Crosa cois bóthair agus seaneaglaisí",
+  "lead": "Crosa cois bóthair agus tithe adhartha adhmaid, stairiúla nó oidhreachta sa Rómáin, ó OpenStreetMap. Ní gach eaglais.",
+  "cards": [
+   [
+    "🪵",
+    "Seanadhmad",
+    "Scagaire ar leith d’áiteanna atá mapáilte mar fhoirgnimh adhmaid."
+   ],
+   [
+    "🛠️",
+    "Cúram",
+    "Tabhair faoi deara go dteastaíonn deisiú ó chros nó go bhfuil sí imithe."
+   ]
+  ],
+  "faq": [
+   [
+    "Cén fáth a bhfuil cros i mo shráidbhaile ar iarraidh?",
+    "Is dócha nach bhfuil sí ar OpenStreetMap fós. Is féidir í a chur leis san aip."
+   ],
+   [
+    "An bhfuil siad ar oscailt?",
+    "Ní thaispeántar uaireanta ach má tá siad mapáilte. Fiafraigh sa pharóiste."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "cros cois bóthair",
+  "wayside_shrine": "scrín cois bóthair",
+  "church": "eaglais",
+  "monastery": "mainistir",
+  "wood": "adhmad",
+  "stone": "cloch",
+  "metal": "miotal",
+  "romanian_orthodox": "Ceartchreidmheach Rómánach",
+  "greek_catholic": "Caitliceach Gréagach",
+  "roman_catholic": "Caitliceach Rómhánach",
+  "reformed": "Leasaithe",
+  "yes": "tá"
+ },
+ "filters": {
+  "cross": "✝️ Crosa cois bóthair",
+  "wood": "🪵 Adhmaid",
+  "lmi": "🏷️ Le cód LMI"
+ }
+}

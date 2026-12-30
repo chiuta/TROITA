@@ -1,0 +1,63 @@
+{
+ "tagline": "obcestni križi ter stare in lesene cerkve",
+ "singular": "Sveti kraj",
+ "fields": {
+  "historic": "Zgodovinska vrsta",
+  "building:material": "Material",
+  "material": "Material",
+  "denomination": "Veroizpoved",
+  "start_date": "Iz leta",
+  "ref:RO:lmi": "Koda dediščine LMI",
+  "opening_hours": "Delovni čas"
+ },
+ "reports": {
+  "ok": "✅ Vzdrževano",
+  "damaged": "🛠️ Potrebuje popravilo",
+  "missing": "❓ Ni več tam"
+ },
+ "landing": {
+  "headline": "Obcestni križi in stare cerkve",
+  "lead": "Obcestni križi ter lesene, zgodovinske ali zavarovane svete stavbe v Romuniji iz OpenStreetMap. Ne vse cerkve.",
+  "cards": [
+   [
+    "🪵",
+    "Starodavne lesene gradnje",
+    "Ločen filter za kraje, kartirane kot lesene."
+   ],
+   [
+    "🛠️",
+    "Skrb",
+    "Zabeležite, da križ potrebuje popravilo ali ga ni več."
+   ]
+  ],
+  "faq": [
+   [
+    "Zakaj manjka križ v moji vasi?",
+    "Verjetno ga še ni v OpenStreetMap. Lahko ga dodate v aplikaciji."
+   ],
+   [
+    "So odprte?",
+    "Urnik se pokaže le, če je kartiran. Vprašajte v župniji."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "obcestni križ",
+  "wayside_shrine": "obcestna kapelica",
+  "church": "cerkev",
+  "monastery": "samostan",
+  "wood": "les",
+  "stone": "kamen",
+  "metal": "kovina",
+  "romanian_orthodox": "romunska pravoslavna",
+  "greek_catholic": "grškokatoliška",
+  "roman_catholic": "rimskokatoliška",
+  "reformed": "reformirana",
+  "yes": "da"
+ },
+ "filters": {
+  "cross": "✝️ Obcestni križi",
+  "wood": "🪵 Lesene",
+  "lmi": "🏷️ S kodo LMI"
+ }
+}

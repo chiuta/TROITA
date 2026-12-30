@@ -1,0 +1,63 @@
+{
+ "tagline": "slaleb tat-triq u knejjes antiki jew tal-injam",
+ "singular": "Post sagru",
+ "fields": {
+  "historic": "Tip storiku",
+  "building:material": "Materjal",
+  "material": "Materjal",
+  "denomination": "Denominazzjoni",
+  "start_date": "Data tax-xogħol",
+  "ref:RO:lmi": "Kodiċi tal-wirt LMI",
+  "opening_hours": "Ħinijiet"
+ },
+ "reports": {
+  "ok": "✅ Meħud ħsiebu",
+  "damaged": "🛠️ Jeħtieġ tiswija",
+  "missing": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Slaleb tat-triq u knejjes antiki",
+  "lead": "Slaleb tat-triq u postijiet tal-qima tal-injam, storiċi jew ta’ wirt fir-Rumanija, minn OpenStreetMap. Mhux kull knisja.",
+  "cards": [
+   [
+    "🪵",
+    "Injam antik",
+    "Filtru separat għal postijiet immappjati bħala tal-injam."
+   ],
+   [
+    "🛠️",
+    "Kura",
+    "Innota li salib jeħtieġ tiswija jew m’għadux hemm."
+   ]
+  ],
+  "faq": [
+   [
+    "Għaliex hemm salib nieqes fir-raħal tiegħi?",
+    "Probabbilment għadu mhux fuq OpenStreetMap. Tista’ żżidu fl-app."
+   ],
+   [
+    "Huma miftuħa?",
+    "Il-ħinijiet jidhru biss jekk immappjati. Staqsi fil-parroċċa."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "salib tat-triq",
+  "wayside_shrine": "niċċa tat-triq",
+  "church": "knisja",
+  "monastery": "monasteru",
+  "wood": "injam",
+  "stone": "ġebel",
+  "metal": "metall",
+  "romanian_orthodox": "Ortodossa Rumena",
+  "greek_catholic": "Kattolika Griega",
+  "roman_catholic": "Kattolika Rumana",
+  "reformed": "Riformata",
+  "yes": "iva"
+ },
+ "filters": {
+  "cross": "✝️ Slaleb tat-triq",
+  "wood": "🪵 Tal-injam",
+  "lmi": "🏷️ B’kodiċi LMI"
+ }
+}

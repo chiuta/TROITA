@@ -1,0 +1,63 @@
+{
+ "tagline": "wegkruisen en oude of houten kerken",
+ "singular": "Heilige plek",
+ "fields": {
+  "historic": "Historisch type",
+  "building:material": "Materiaal",
+  "material": "Materiaal",
+  "denomination": "Geloofsrichting",
+  "start_date": "Dateert van",
+  "ref:RO:lmi": "LMI-erfgoedcode",
+  "opening_hours": "Openingstijden"
+ },
+ "reports": {
+  "ok": "✅ Verzorgd",
+  "damaged": "🛠️ Moet hersteld worden",
+  "missing": "❓ Er niet meer"
+ },
+ "landing": {
+  "headline": "Wegkruisen en oude kerken",
+  "lead": "Wegkruisen en houten, historische of monumentale gebedshuizen in Roemenië uit OpenStreetMap. Niet elke kerk.",
+  "cards": [
+   [
+    "🪵",
+    "Oud hout",
+    "Een apart filter voor plekken die als houten gebouw zijn vastgelegd."
+   ],
+   [
+    "🛠️",
+    "Zorg",
+    "Noteer dat een kruis hersteld moet worden of verdwenen is."
+   ]
+  ],
+  "faq": [
+   [
+    "Waarom ontbreekt een kruis in mijn dorp?",
+    "Waarschijnlijk staat het nog niet in OpenStreetMap. Je kunt het in de app toevoegen."
+   ],
+   [
+    "Zijn ze open?",
+    "Tijden verschijnen alleen als ze zijn vastgelegd. Vraag het bij de parochie."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "wegkruis",
+  "wayside_shrine": "wegkapel",
+  "church": "kerk",
+  "monastery": "klooster",
+  "wood": "hout",
+  "stone": "steen",
+  "metal": "metaal",
+  "romanian_orthodox": "Roemeens-orthodox",
+  "greek_catholic": "Grieks-katholiek",
+  "roman_catholic": "Rooms-katholiek",
+  "reformed": "Gereformeerd",
+  "yes": "ja"
+ },
+ "filters": {
+  "cross": "✝️ Wegkruisen",
+  "wood": "🪵 Van hout",
+  "lmi": "🏷️ Met LMI-code"
+ }
+}

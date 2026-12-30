@@ -1,0 +1,63 @@
+{
+ "tagline": "ceļmalas krusti un senas vai koka baznīcas",
+ "singular": "Svēta vieta",
+ "fields": {
+  "historic": "Vēsturiskais tips",
+  "building:material": "Materiāls",
+  "material": "Materiāls",
+  "denomination": "Konfesija",
+  "start_date": "Datējums",
+  "ref:RO:lmi": "LMI mantojuma kods",
+  "opening_hours": "Darba laiks"
+ },
+ "reports": {
+  "ok": "✅ Kopts",
+  "damaged": "🛠️ Jāremontē",
+  "missing": "❓ Vairs tur nav"
+ },
+ "landing": {
+  "headline": "Ceļmalas krusti un senas baznīcas",
+  "lead": "Ceļmalas krusti un koka, vēsturiski vai aizsargāti dievnami Rumānijā no OpenStreetMap. Ne visas baznīcas.",
+  "cards": [
+   [
+    "🪵",
+    "Senā koka būve",
+    "Atsevišķs filtrs vietām, kas kartētas kā koka būves."
+   ],
+   [
+    "🛠️",
+    "Gādība",
+    "Atzīmē, ka krusts jāremontē vai ir pazudis."
+   ]
+  ],
+  "faq": [
+   [
+    "Kāpēc trūkst krusta manā ciemā?",
+    "Visticamāk, tā vēl nav OpenStreetMap. Vari to pievienot lietotnē."
+   ],
+   [
+    "Vai tās ir atvērtas?",
+    "Laiki redzami tikai, ja kartēti. Jautā draudzē."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "ceļmalas krusts",
+  "wayside_shrine": "ceļmalas kapela",
+  "church": "baznīca",
+  "monastery": "klosteris",
+  "wood": "koks",
+  "stone": "akmens",
+  "metal": "metāls",
+  "romanian_orthodox": "Rumāņu pareizticīgā",
+  "greek_catholic": "Grieķu katoļu",
+  "roman_catholic": "Romas katoļu",
+  "reformed": "Reformātu",
+  "yes": "jā"
+ },
+ "filters": {
+  "cross": "✝️ Ceļmalas krusti",
+  "wood": "🪵 Koka",
+  "lmi": "🏷️ Ar LMI kodu"
+ }
+}

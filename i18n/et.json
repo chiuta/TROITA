@@ -1,0 +1,63 @@
+{
+ "tagline": "teeristid ning vanad või puukirikud",
+ "singular": "Püha paik",
+ "fields": {
+  "historic": "Ajalooline tüüp",
+  "building:material": "Materjal",
+  "material": "Materjal",
+  "denomination": "Konfessioon",
+  "start_date": "Pärineb aastast",
+  "ref:RO:lmi": "LMI muinsuskood",
+  "opening_hours": "Lahtiolekuajad"
+ },
+ "reports": {
+  "ok": "✅ Hoolitsetud",
+  "damaged": "🛠️ Vajab remonti",
+  "missing": "❓ Pole enam seal"
+ },
+ "landing": {
+  "headline": "Teeristid ja vanad kirikud",
+  "lead": "Rumeenia teeristid ning puidust, ajaloolised või muinsuskaitsealused pühakojad OpenStreetMapist. Mitte kõik kirikud.",
+  "cards": [
+   [
+    "🪵",
+    "Vana palktarind",
+    "Eraldi filter puidust hoonena kaardistatud kohtadele."
+   ],
+   [
+    "🛠️",
+    "Hoolitsus",
+    "Märgi, et rist vajab remonti või on kadunud."
+   ]
+  ],
+  "faq": [
+   [
+    "Miks puudub minu küla rist?",
+    "Tõenäoliselt pole seda veel OpenStreetMapis. Saad selle rakenduses lisada."
+   ],
+   [
+    "Kas need on avatud?",
+    "Ajad on näha ainult siis, kui need on kaardistatud. Küsi kogudusest."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "teerist",
+  "wayside_shrine": "teekabel",
+  "church": "kirik",
+  "monastery": "klooster",
+  "wood": "puit",
+  "stone": "kivi",
+  "metal": "metall",
+  "romanian_orthodox": "rumeenia õigeusk",
+  "greek_catholic": "kreekakatoliku",
+  "roman_catholic": "roomakatoliku",
+  "reformed": "reformeeritud",
+  "yes": "jah"
+ },
+ "filters": {
+  "cross": "✝️ Teeristid",
+  "wood": "🪵 Puidust",
+  "lmi": "🏷️ LMI-koodiga"
+ }
+}

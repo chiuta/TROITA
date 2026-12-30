@@ -1,0 +1,63 @@
+{
+ "tagline": "tienvarsiristit ja vanhat tai puukirkot",
+ "singular": "Pyhä paikka",
+ "fields": {
+  "historic": "Historiallinen tyyppi",
+  "building:material": "Materiaali",
+  "material": "Materiaali",
+  "denomination": "Kirkkokunta",
+  "start_date": "Ajoitus",
+  "ref:RO:lmi": "LMI-kulttuuriperintökoodi",
+  "opening_hours": "Aukioloajat"
+ },
+ "reports": {
+  "ok": "✅ Hyvin hoidettu",
+  "damaged": "🛠️ Kaipaa korjausta",
+  "missing": "❓ Ei enää paikalla"
+ },
+ "landing": {
+  "headline": "Tienvarsiristit ja vanhat kirkot",
+  "lead": "Romanian tienvarsiristit sekä puiset, historialliset tai suojellut pyhäköt OpenStreetMapista. Ei kaikkia kirkkoja.",
+  "cards": [
+   [
+    "🪵",
+    "Vanha puurakenne",
+    "Oma suodatin puurakenteisiksi kartoitetuille kohteille."
+   ],
+   [
+    "🛠️",
+    "Huolenpito",
+    "Merkitse, että risti kaipaa korjausta tai on kadonnut."
+   ]
+  ],
+  "faq": [
+   [
+    "Miksi kyläni risti puuttuu?",
+    "Se ei luultavasti ole vielä OpenStreetMapissa. Voit lisätä sen sovelluksessa."
+   ],
+   [
+    "Ovatko ne auki?",
+    "Ajat näkyvät vain, jos ne on kartoitettu. Kysy seurakunnasta."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "tienvarsiristi",
+  "wayside_shrine": "tienvarsikappeli",
+  "church": "kirkko",
+  "monastery": "luostari",
+  "wood": "puu",
+  "stone": "kivi",
+  "metal": "metalli",
+  "romanian_orthodox": "romanialainen ortodoksi",
+  "greek_catholic": "kreikkalaiskatolinen",
+  "roman_catholic": "roomalaiskatolinen",
+  "reformed": "reformoitu",
+  "yes": "kyllä"
+ },
+ "filters": {
+  "cross": "✝️ Tienvarsiristit",
+  "wood": "🪵 Puinen",
+  "lmi": "🏷️ LMI-koodilla"
+ }
+}
