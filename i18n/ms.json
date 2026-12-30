@@ -1,0 +1,63 @@
+{
+ "tagline": "salib tepi jalan dan gereja lama atau kayu",
+ "singular": "Tempat suci",
+ "fields": {
+  "historic": "Jenis sejarah",
+  "building:material": "Bahan",
+  "material": "Bahan",
+  "denomination": "Mazhab",
+  "start_date": "Tempoh",
+  "ref:RO:lmi": "Kod warisan LMI",
+  "opening_hours": "Waktu operasi"
+ },
+ "reports": {
+  "ok": "✅ Dijaga",
+  "damaged": "🛠️ Perlu dibaiki",
+  "missing": "❓ Sudah tiada di situ"
+ },
+ "landing": {
+  "headline": "Salib tepi jalan dan gereja lama",
+  "lead": "Salib tepi jalan dan rumah ibadat kayu, bersejarah atau warisan di Romania, daripada OpenStreetMap. Bukan semua gereja.",
+  "cards": [
+   [
+    "🪵",
+    "Kayu lama",
+    "Penapis khusus tempat yang ditandakan daripada kayu."
+   ],
+   [
+    "🛠️",
+    "Penjagaan",
+    "Catat salib yang perlu dibaiki atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa salib di kampung saya tiada?",
+    "Mungkin belum ada di OpenStreetMap. Anda boleh menambahnya dalam aplikasi."
+   ],
+   [
+    "Adakah ia dibuka?",
+    "Waktu hanya muncul jika dipetakan. Tanya paroki."
+   ]
+  ]
+ },
+ "values": {
+  "wayside_cross": "salib tepi jalan",
+  "wayside_shrine": "tempat doa tepi jalan",
+  "church": "gereja",
+  "monastery": "biara",
+  "wood": "kayu",
+  "stone": "batu",
+  "metal": "logam",
+  "romanian_orthodox": "Ortodoks Romania",
+  "greek_catholic": "Katolik Yunani",
+  "roman_catholic": "Katolik Rom",
+  "reformed": "Reform",
+  "yes": "ya"
+ },
+ "filters": {
+  "cross": "✝️ Salib tepi jalan",
+  "wood": "🪵 Kayu",
+  "lmi": "🏷️ Berkod LMI"
+ }
+}
